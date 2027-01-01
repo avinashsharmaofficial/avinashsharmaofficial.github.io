@@ -1,487 +1,269 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Avinash Sharma | MIS &amp; Business Analytics</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,600&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kahaani Kinara | Love stories and shayari</title>
+<meta name="description" content="Love stories, short stories and shayari in Hindi and English.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
 <style>
-/* 🎨 COLOURS: shades #E8F5F1 #BFE6D9 #5CBCA2, with neutral text and dark background */
-:root{--bg:#121514;--ink:#F4F6F5;--mute:#B4BBB9;--card:#1b1f1e;--line:#BFE6D92e;--hot:#5CBCA2;--or:#5CBCA2;--sand:#BFE6D9;--tint:#5CBCA21f;--grad:linear-gradient(100deg,#5CBCA2,#BFE6D9);--on:#121514;color-scheme:dark}
-[data-theme=light]{--bg:#E8F5F1;--ink:#17201d;--mute:#4f5a56;--card:#fff;--line:#BFE6D9;--hot:#5CBCA2;--or:#5CBCA2;--sand:#BFE6D9;--tint:#E8F5F1;color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
-html{overflow-x:clip;background:var(--bg);scroll-behavior:smooth;scroll-padding-top:20px}
-body{color:var(--ink);font:16px/1.65 "Inter Tight",system-ui,sans-serif;overflow-x:hidden;padding-bottom:110px}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(50% 45% at 95% 0,#5CBCA226,transparent),radial-gradient(45% 40% at 0 100%,#5CBCA240,transparent)}
-#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
-main{position:relative;z-index:1;width:min(1320px,100%);margin:auto;padding:14px clamp(12px,3vw,40px) 0}
-a{color:inherit;text-decoration:none}ul{list-style:none}
-button,input,textarea{font:inherit;color:inherit;border:0;background:none}
-button,summary{cursor:pointer}:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
-[hidden]{display:none!important}
-h2{font-size:clamp(1.8rem,3.2vw,2.6rem);font-weight:600;letter-spacing:-.02em;line-height:1.15;padding-bottom:14px;margin:84px 0 24px;position:relative}
-h2 i{font-style:normal;color:var(--or)}
-h2::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:3px;background:linear-gradient(90deg,#5CBCA2,#5CBCA2,#BFE6D9,#5CBCA2) 0 0/200% 100%;animation:flow 4s linear infinite;transform-origin:left;scale:0 1;transition:scale 1s .2s}
-h2.in::after{scale:1 1}
-@keyframes flow{to{background-position:200% 0}}
-h3{font-size:1.12rem;font-weight:600;line-height:1.35}
-small{display:block;color:var(--mute);font-size:.88rem}
-.lead{color:var(--mute);margin:-8px 0 18px}
-.t{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;transition:translate .25s,border-color .25s,box-shadow .25s}
-.t:hover{border-color:var(--or);box-shadow:0 14px 40px #5CBCA226;translate:0 -4px}
-.btn{display:inline-block;padding:11px 20px;border-radius:99px;background:var(--grad);color:var(--on);font-weight:600;cursor:pointer;transition:translate .2s,box-shadow .2s}
-.btn:hover{translate:0 -2px;box-shadow:0 8px 22px #5CBCA255}
-.btn.k{background:var(--card);border:1px solid var(--line);color:var(--ink)}
-.chips,.tags{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{padding:7px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
-.chips .on{background:var(--grad);border-color:transparent;color:var(--on)}
-.tags span{padding:4px 11px;border-radius:8px;border:1px solid var(--line);font-size:.85rem;transition:background .2s,color .2s,translate .2s}
-.tags span:hover{background:var(--or);border-color:var(--or);color:var(--on);translate:0 -3px}
-/* 🖱️ CURSOR EFFECTS */
-#glow,#ring{position:fixed;left:0;top:0;border-radius:50%;pointer-events:none;translate:-999px -999px}
-#glow{width:420px;height:420px;margin:-210px;background:radial-gradient(circle,#5CBCA233,transparent 65%)}
-#ring{width:34px;height:34px;margin:-17px;border:2px solid var(--hot);z-index:20;transition:translate .12s ease-out,scale .2s}
-.t{position:relative;transform-style:preserve-3d}
-.t::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),#5CBCA22e,transparent 70%);opacity:0;transition:opacity .25s}
-.t:hover::before{opacity:1}
-.t{rotate:var(--ax,1 0 0) var(--ang,0deg)}
-/* 🎯 icons and shade accents */
-.ic{display:inline-grid;place-content:center;width:40px;height:40px;margin-right:10px;border-radius:12px;background:var(--grad);color:#121514;vertical-align:middle;animation:bounce 1.8s ease-in-out infinite alternate}
-.ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.two .ic{margin-bottom:12px}
-.tags span{background:var(--tint)}
-[data-theme=light] .stats .t{background:#BFE6D9;border-color:#5CBCA2}
-[data-theme=light] .stats .big,[data-theme=light] #say b,[data-theme=light] .works sup{color:var(--ink)}
-/* 📬 contact: four blocks take 1/3, message form takes 2/3 */
-@media(min-width:901px){.two.contact{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
-[data-theme=light] .motto{color:var(--ink);background:none;animation:none}
-.certs{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;padding:14px 0 6px}
-.cert{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;width:min(100%,320px);padding:32px 24px}
-/* 🚀 FIRST SCREEN */
-.hero{position:relative;height:min(92svh,860px);min-height:660px;border-radius:28px;overflow:hidden;border:1px solid var(--line)}
-.face{position:absolute;inset:0 auto 0 0;width:54%}
-.face img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(1);-webkit-mask:linear-gradient(90deg,#000 60%,transparent);mask:linear-gradient(90deg,#000 60%,transparent)}
-.tab{position:absolute;left:0;top:0;background:var(--bg);padding:16px 28px 18px 22px;border-radius:0 0 28px 0;font-weight:500}
-.cvtop{position:absolute;left:180px;top:14px;z-index:3}
-.works{position:absolute;top:80px;right:4%;width:39%;z-index:2}
-.works p.h{font-size:2.2rem;font-weight:600}.works sup{font-size:.4em;color:var(--or)}
-.works a{display:flex;justify-content:space-between;align-items:center;gap:12px;height:48px;padding:0 14px;border-bottom:1px solid var(--line);border-radius:10px;transition:padding .25s}
-.works b{font-weight:500}.works a.on{background:var(--grad);color:var(--on);padding-left:26px}.works a.on small{color:var(--on)}
-#peek{display:block;width:clamp(190px,calc((100svh - 540px)*1.6),330px);aspect-ratio:16/10;object-fit:cover;object-position:top;margin:18px 12px 0 auto;border-radius:14px;border:2px solid var(--or);background:#1b1f1e;box-shadow:0 20px 45px #0008;rotate:3deg}
-#peek.swap{animation:swap .5s ease-out}@keyframes swap{from{opacity:0;translate:30px 0;scale:.92}}
-.name{position:absolute;left:clamp(20px,12%,180px);bottom:96px;z-index:2;font-size:clamp(3.8rem,8.4vw,8rem);font-weight:600;line-height:.95;letter-spacing:-.04em}
-.name span{display:block;animation:rise .8s both}.name em{color:var(--or);animation-delay:.15s}
-@keyframes rise{from{opacity:0;translate:0 40px}}
-.facts{position:absolute;left:26px;bottom:18px;display:flex;gap:36px;align-items:center;z-index:2;font-weight:500}
-.orbs{position:absolute;right:22px;bottom:18px;display:flex;gap:10px;align-items:flex-end;z-index:2}
-.orbs>a,.orbs>button{width:52px;height:52px;border-radius:50%;display:grid;place-content:center;text-align:center;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:1.05rem;transition:translate .2s,border-color .2s}
-.orbs>:hover{translate:0 -5px;border-color:var(--or)}.orbs>.on{background:var(--or);color:var(--on)}
-.orbs>.cta{width:100px;height:100px;background:var(--grad);border:0;color:var(--on);font-size:1rem}
-#pc{position:absolute;right:22px;bottom:130px;z-index:4;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--or);box-shadow:0 20px 60px #0007;max-width:calc(100% - 28px);animation:swap .25s ease-out}
-#pc b{display:block;margin-bottom:12px;overflow-wrap:anywhere}#pc .btn{padding:7px 15px;margin:0 6px 6px 0;font-size:.9rem}
-/* 👤 ABOUT + NUMBERS */
-.about{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin-top:22px}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.big{font-size:2.6rem;font-weight:600;line-height:1.1;color:var(--or)}
-/* 🧠 SKILLS */
-.stage{position:relative;margin-inline:calc(50% - 50vw)}
-#eng{display:block;width:100%;height:480px;touch-action:pan-y;cursor:grab}
-#say{text-align:center;min-height:30px;margin-bottom:16px;color:var(--mute)}#say b{color:var(--or)}
-.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.sk{cursor:pointer}.sk.on{border-color:var(--or);box-shadow:0 0 0 1px var(--or),0 14px 40px #5CBCA233}
-.sk h3{margin-bottom:14px}
-.in .tags span{animation:pop .45s both;animation-delay:calc(var(--n)*.07s + .2s)}
-@keyframes pop{from{opacity:0;scale:.5}}
-/* 🛠️ PROJECTS */
-.pgrid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,370px),1fr));margin-top:16px}
-.proj{display:flex;flex-direction:column;gap:12px;scroll-margin-top:20px}
-.shot{position:relative;display:block;width:100%;aspect-ratio:16/10;border-radius:12px;overflow:hidden;background:#1b1f1e;cursor:zoom-in}
-.shot img{width:100%;height:100%;object-fit:contain;transition:scale .5s}.proj:hover .shot img{scale:1.06}
-.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,#ffffff2e 50%,transparent 60%) 200% 0/300% 100% no-repeat;animation:shine 4.5s ease-in-out infinite}
-@keyframes shine{0%,55%{background-position:120% 0}100%{background-position:-20% 0}}
-.proj ul{list-style:disc;padding-left:18px;font-size:.95rem}.proj li::marker{color:var(--or)}
-.proj .tags{margin-top:auto;padding-top:6px}
-dialog{margin:auto;border:0;background:none;max-width:96vw;max-height:90vh}dialog img{display:block;width:min(1000px,94vw);max-height:90vh;object-fit:contain;border-radius:14px}dialog::backdrop{background:#000d}
-/* 🎓 EDUCATION + EXPERIENCE timeline */
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.line{position:relative;display:grid;gap:14px;align-content:start;padding-left:30px}
-.line::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:2px;background:linear-gradient(transparent,#5CBCA2,#5CBCA2,transparent) 0 0/100% 200px;animation:drip 2.2s linear infinite}
-@keyframes drip{to{background-position:0 200px}}
-.line>*{position:relative}
-.line>*::after{content:"";position:absolute;left:-28px;top:28px;width:12px;height:12px;border-radius:50%;background:var(--or);animation:ping 2s ease-out infinite}
-@keyframes ping{0%{box-shadow:0 0 0 0 #5CBCA2aa}100%{box-shadow:0 0 0 12px #5CBCA200}}
-summary{list-style:none;display:flex;justify-content:space-between;gap:12px}summary::after{content:"+";font-size:1.5rem;color:var(--or)}[open] summary::after{content:"−"}
-details ul{list-style:disc;padding:12px 0 0 18px}[open] ul{animation:rise .4s both}
-/* 🎮 BEYOND + 📬 CONTACT */
-.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-@keyframes bounce{to{translate:0 -8px;rotate:10deg}}
-.links{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:18px}
-.links .t{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:18px 10px}
-.links b{font-weight:600}
-.em{display:inline-grid;place-content:center;width:56px;height:56px;border-radius:16px;background:var(--tint);border:1px solid var(--line);font-size:1.7rem;line-height:1}
-.em i{font-style:normal;filter:sepia(1) hue-rotate(110deg) saturate(1.6)}
-.links .em{transition:scale .25s,rotate .25s}.links .t:hover .em{scale:1.15;rotate:-8deg}
-#form{display:flex;flex-direction:column;gap:12px}#form input,#form textarea{margin:0}#form textarea{flex:1;resize:vertical;min-height:150px}
-#form h3{display:flex;align-items:center;gap:12px}#form .em{width:42px;height:42px;font-size:1.3rem;border-radius:12px}
-.acts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.acts .btn{text-align:center;border:1px solid transparent}.acts .btn.k{border-color:var(--line)}
-@media(max-width:560px){.acts{grid-template-columns:1fr}}
-input,textarea{width:100%;padding:13px 18px;border-radius:14px;background:var(--bg);border:1px solid var(--line);margin-bottom:10px}
-input:focus,textarea:focus{border-color:var(--or)}
-footer{margin-top:60px;text-align:center}
-.motto{font-size:1.2rem;font-weight:600;max-width:640px;margin:auto;background:linear-gradient(90deg,var(--ink),var(--hot),var(--sand),var(--ink)) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
-/* 🧭 MENU, THEME BUTTON, PROGRESS LINE */
-nav{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);display:flex;gap:2px;padding:6px;border-radius:99px;background:#1b1f1e;color:#F4F6F5;border:1px solid #ffffff24;z-index:5;white-space:nowrap}
-nav a{padding:8px 13px;border-radius:99px;font-size:14px}nav a.on{background:var(--grad);color:#121514}
-#theme{position:absolute;top:28px;right:calc(max(0px,50vw - 660px) + clamp(12px,3vw,40px) + 16px);z-index:6;padding:7px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
-#bar{position:fixed;top:0;left:0;width:100%;height:3px;background:var(--grad);transform-origin:left;transform:scaleX(0);z-index:9}
-/* ✨ SCROLL ANIMATIONS: add data-a="up", "left", "right" or "zoom" to anything */
-.js [data-a]{opacity:0;transition:opacity .7s var(--w,0s),transform .7s cubic-bezier(.2,.9,.3,1.2) var(--w,0s),translate .25s,border-color .25s,box-shadow .25s}
-.js [data-a=up]{transform:translateY(60px)}.js [data-a=left]{transform:translateX(-70px)}.js [data-a=right]{transform:translateX(70px)}.js [data-a=zoom]{transform:scale(.8)}
-.js [data-a].in{opacity:1;transform:none}
-/* 📱 PHONE AND TABLET */
-@media(max-width:1100px){.four{grid-template-columns:1fr 1fr}}
-@media(max-width:900px){
-.hero{height:auto;min-height:0;display:flex;flex-direction:column}
-.face{position:relative;width:100%;height:58svh}.face img{-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}
-.name{position:relative;left:auto;bottom:auto;margin:-.8em 18px 0;font-size:clamp(3.4rem,17vw,6.5rem);order:1}
-.works{position:static;width:auto;margin:26px 14px 0;order:2}.facts{position:static;margin:22px 22px 0;flex-wrap:wrap;gap:22px;order:3}
-.orbs{position:static;margin:22px 10px;justify-content:center;gap:8px;order:4}.orbs>a,.orbs>button{width:46px;height:46px}.orbs>.cta{width:90px;height:90px}
-#pc{position:static;order:5;margin:0 14px 18px}
-.about,.cols,.two{grid-template-columns:1fr}.cols{gap:0}#eng{height:390px}nav a{padding:8px 9px;font-size:13px}}
-@media(max-width:560px){.four{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}h2::after{scale:1 1}}
+body{font-family:"Times New Roman",Georgia,"Noto Serif Devanagari",serif;color:#4b4f58;background:#fff;line-height:1.65;font-size:16px}
+a{color:#0170b9;text-decoration:none}a:hover{color:#3a3a3a}
+h1,h2,h3,.sans{font-family:Arial,Helvetica,"Nirmala UI",sans-serif;color:#3a3a3a;line-height:1.35}
+.ticker{padding:4px 12px;font-size:15px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:14px 5%;border-bottom:1px solid #e5e5e5}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Dancing Script",cursive;font-size:38px;color:#111}
+.logo svg{width:64px;height:52px}
+nav{display:flex;flex-wrap:wrap;gap:4px 28px}
+.menu{position:relative;padding:8px 0}
+.drop{display:none;position:absolute;left:0;top:100%;background:#fff;border:1px solid #e5e5e5;min-width:190px;z-index:20}
+.drop a{display:block;padding:8px 14px}
+.menu:hover .drop,.menu:focus-within .drop{display:block}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px}
+main{padding:32px 28px;border-right:1px solid #e5e5e5;min-width:0}
+aside{padding:32px 28px;min-width:0}
+.head{font-size:30px;margin:12px 0 22px}
+.head a{color:#0170b9;text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.card{background:#f5f5f5;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.card .in{padding:18px 20px 22px}
+.card h3{font-size:22px;margin-bottom:10px}
+.card h3 a{color:#3a3a3a}
+.meta{font-size:14px;display:flex;flex-wrap:wrap;gap:4px 22px;margin-bottom:14px}
+.more{display:inline-block;margin:14px 0 0 20px}
+.pager{display:flex;flex-wrap:wrap;gap:5px;margin:24px 10px}
+.pager a{border:1px solid #555;color:#555;padding:5px 13px}
+.pager a.on{color:#000;background:#eee}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:40px;margin:30px 0}
+.two .grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.two h3{font-size:19px;text-align:center}
+.two .card .in{text-align:center}
+.dots{display:flex;justify-content:center;gap:10px;margin-top:20px}
+.dots button{width:10px;height:10px;border-radius:50%;border:0;background:#bbb;cursor:pointer}
+.dots button.on{background:#333}
+.widget{margin-bottom:34px}
+.widget h2{font-size:24px;margin-bottom:14px}
+.widget li{list-style:none;margin-bottom:9px;overflow-wrap:anywhere}
+input,textarea,select{width:100%;font:inherit;padding:11px 14px;border:1px solid #ddd;background:#fafafa;color:#333;margin-bottom:12px}
+textarea{min-height:130px;resize:vertical}
+input[type=checkbox]{width:auto;margin-right:8px}
+.btn{display:inline-block;background:#0170b9;color:#fff;border:0;padding:10px 20px;font:inherit;cursor:pointer}
+.btn:hover{background:#3a3a3a;color:#fff}.btn:disabled{background:#999;cursor:default}
+.btn.green{background:#128c4a}
+.links{display:flex;flex-direction:column;gap:10px}.links .btn{text-align:center}
+.page{max-width:820px}
+.page p{margin-bottom:16px}
+.poem{white-space:pre-wrap;font-size:20px;line-height:1.9;margin:20px 0 30px;overflow-wrap:anywhere}
+.post{border-bottom:1px solid #eee;padding:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.stars{color:#c98a1b;letter-spacing:2px}
+.msg{margin:10px 0;font-weight:bold}
+.hp{position:absolute;left:-9999px}
+.about{padding:24px 20px;border-top:1px solid #e5e5e5}
+.about p,.about ul{margin-bottom:18px}.about ul{padding-left:48px}
+footer{background:#eee;text-align:center;padding:32px 16px 70px}
+.wa{position:fixed;right:26px;bottom:24px;width:56px;height:56px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;z-index:30}
+.wa svg{width:32px;height:32px;fill:#fff}
+@media(max-width:920px){.layout{grid-template-columns:1fr}main{border:0;padding:20px 16px}aside{padding:10px 16px 30px}header{justify-content:center}nav{justify-content:center}}
+#search{display:flex;flex:1;min-width:240px;max-width:520px}
+#search input{margin:0;min-width:0}
+header nav{width:100%;justify-content:center}
+.cut{white-space:pre-line;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{border:1px solid #ccc;padding:4px 14px}.chips a.on{background:#0170b9;color:#fff}
+.stage{display:flex;width:150%;margin-left:-25%;align-items:center}
+#walls{overflow:hidden;margin-bottom:28px}
+.slide{flex:0 0 33.333%;padding:0 6px;display:flex;justify-content:center}
+.slide img{display:block;max-width:100%;max-height:440px;width:auto;height:auto;cursor:pointer}
+.bar{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:10px}
+.bar .btn{padding:6px 16px}
 </style>
 </head>
 <body>
-<canvas id="fx" aria-hidden="true"></canvas>
-<div id="glow" aria-hidden="true"></div><div id="ring" aria-hidden="true"></div>
-<div id="bar"></div>
-<main>
-<button id="theme"></button>
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║  🚀  [HERO] Photo, works list with preview, name, round buttons
-║  ✏️  Photo file: images/portrait.jpg
-╚══════════════════════════════════════════════════════════════╝
--->
-<section class="hero" id="home">
-  <div class="face"><img src="images/portrait.jpg" alt="Portrait of Avinash Sharma" onerror="this.hidden=true"><a class="tab" href="#about">About me ↘</a></div>
-  <a class="btn cvtop" href="Avinash_Sharma_Resume.pdf" download>Résumé ↓</a>
-  <div class="works">
-    <p class="h">Works <sup>(5)</sup></p>
-    <ul id="list">
-      <li><a href="#p1" data-img="images/sheetgrid.webp"><b>SheetGrid Studio</b><small>Excel</small></a></li>
-      <li><a href="#p2" data-img="images/whatsapp.webp"><b>WH Auto Share</b><small>WhatsApp</small></a></li>
-      <li><a href="#p3" data-img="images/app-builder.webp"><b>App Builder</b><small>Python</small></a></li>
-      <li><a href="#p4" data-img="images/one-click.svg"><b>One-click reporting</b><small>Automation</small></a></li>
-      <li><a href="#p5" data-img="images/summer-grt.svg"><b>Summer GRT</b><small>Supply chain</small></a></li>
-    </ul>
-    <img id="peek" alt="Project preview" src="images/sheetgrid.webp">
-  </div>
-  <h1 class="name"><span>Avinash</span> <span><em>Sharma</em></span></h1>
-  <div class="facts"><p><small>Currently</small>MIS Executive, Vivo-UP</p><p><small>Based in</small>Lucknow, India</p></div>
-  <div class="orbs">
-    <a href="https://www.linkedin.com/in/avinash-sharma-289844293/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-    <a href="https://github.com/avinashsharmaofficial" target="_blank" rel="noopener" aria-label="GitHub">Git</a>
-    <button type="button" data-pc="phone" aria-label="Show phone number" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></button>
-    <button type="button" data-pc="mail" aria-label="Show Gmail address" aria-expanded="false">@</button>
-    <a class="cta" href="#contact">Let’s talk</a>
-  </div>
-  <div id="pc" hidden></div>
-</section>
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║  👤  [ABOUT] Bio and numbers
-║  ✏️  Edit the sentences inside <p>
-╚══════════════════════════════════════════════════════════════╝
--->
-<div class="about" id="about">
-  <div class="t" data-a="left"><h3>About me</h3><p>I turn sales and inventory data into decisions people can act on. At Vivo-UP, I run MIS reporting and build Python and Excel tools that cut out repetitive work. An MBA in Business Analytics helps me connect the numbers to the business.</p><p style="margin-top:16px"><a class="btn" href="Avinash_Sharma_Resume.pdf" download>Download résumé</a></p></div>
-  <div class="stats">
-    <div class="t" data-a="zoom"><div class="big">23</div>zones reported</div>
-    <div class="t" data-a="zoom" style="--w:.1s"><div class="big">100+</div>distributors monitored</div>
-    <div class="t" data-a="zoom" style="--w:.2s"><div class="big">2L+</div>rows analysed</div>
-    <div class="t" data-a="zoom" style="--w:.3s"><div class="big">20K</div>units returned in 20 days</div>
-  </div>
+
+<div class="ticker" id="ticker"></div>
+<header>
+  <a class="logo" href="#/">
+    <svg viewBox="0 0 64 52" aria-hidden="true"><path fill="#e0115f" d="M22 44C-8 24 4 0 22 13 40 0 52 24 22 44Z"/><path fill="#ff7eb3" d="M44 50C24 36 31 19 44 28 57 19 66 36 44 50Z"/></svg>
+    Kahaani Kinara
+  </a>
+  <form id="search" role="search"><input name="q" type="search" placeholder="Search: sad quote, hindi shayari..." aria-label="Search everything"><button class="btn">Search</button></form>
+  <nav id="nav"></nav>
+</header>
+
+<div class="layout">
+  <main id="main"></main>
+  <aside>
+    <div class="widget"><h2>Categories</h2><ul id="cats"></ul></div>
+    <div class="widget"><h2>Stay Connected</h2><div class="links" data-links></div></div>
+  </aside>
 </div>
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║  🧠  [SKILLS] Moving skill sphere and four skill cards
-║  ✏️  Card skills are below. Sphere names are in NODES in the script
-╚══════════════════════════════════════════════════════════════╝
--->
-<section id="skills"><h2 data-a="left">Skills</h2>
-  <p class="lead" data-a="left">I don’t just report data. I turn it into decisions. Click a node or a card.</p>
-  <div class="stage" data-a="zoom"><canvas id="eng" role="img" aria-label="Rotating sphere of skills; the same skills are listed in the cards below"></canvas></div>
-  <p id="say" aria-live="polite"></p>
-  <div class="four">
-    <article class="t sk" data-g="bi" data-a="left" style="--w:0.0s" tabindex="0"><h3><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>Reporting &amp; BI</h3><div class="tags"><span style="--n:0">Advanced Excel</span><span style="--n:1">Power BI</span><span style="--n:2">SQL basics</span><span style="--n:3">PowerPoint</span><span style="--n:4">MIS reporting</span><span style="--n:5">KPI dashboards</span><span style="--n:6">Analytics</span></div></article>
-    <article class="t sk" data-g="auto" data-a="up" style="--w:0.1s" tabindex="0"><h3><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg></span>Automation &amp; AI</h3><div class="tags"><span style="--n:0">Python</span><span style="--n:1">Pandas</span><span style="--n:2">Selenium</span><span style="--n:3">CustomTkinter</span><span style="--n:4">openpyxl</span><span style="--n:5">Excel automation</span><span style="--n:6">Gen AI tools</span></div></article>
-    <article class="t sk" data-g="scm" data-a="up" style="--w:0.2s" tabindex="0"><h3><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg></span>Inventory &amp; SCM</h3><div class="tags"><span style="--n:0">Allocation</span><span style="--n:1">Stock movement</span><span style="--n:2">Reverse logistics</span><span style="--n:3">ERP (Logic, V-Work)</span><span style="--n:4">WMS</span></div></article>
-    <article class="t sk" data-g="doc" data-a="right" style="--w:0.30000000000000004s" tabindex="0"><h3><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7"/></svg></span>Business &amp; Docs</h3><div class="tags"><span style="--n:0">BRD</span><span style="--n:1">FRD</span><span style="--n:2">SOPs</span><span style="--n:3">SWIs</span><span style="--n:4">UAT</span><span style="--n:5">Requirement gathering</span><span style="--n:6">Stakeholder communication</span><span style="--n:7">Process optimisation</span></div></article>
-  </div>
-</section>
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║  🛠️  [PROJECTS] One project = one <article>
-║  ✏️  data-c is py or ops and picks the filter
-╚══════════════════════════════════════════════════════════════╝
--->
-<section id="projects"><h2 data-a="left">Projects</h2>
-  <div class="chips" id="filter" data-a="left"><button class="on" data-f="">All</button><button data-f="py">Python</button><button data-f="ops">Supply chain</button></div>
-  <div class="pgrid">
-<!-- 📌 PROJECT: SheetGrid Studio -->
-<article id="p1" class="t proj" data-c="py" data-a="left" style="--w:0.0s"><button class="shot" aria-label="Enlarge SheetGrid Studio"><img src="images/sheetgrid.webp" data-t="SheetGrid Studio" alt="SheetGrid Studio"></button>
-  <h3>SheetGrid Studio<small>Excel workbook splitter</small></h3><p>Desktop app that splits Excel workbooks by any column value.</p><ul><li>Preserves 4 layers: styles, merges, formats, formulas</li><li>4 lock checkpoints before every export</li><li>Delivers consistent, ready-to-share reports for every zone</li><li>Multithreaded design keeps the screen responsive</li></ul><div class="tags"><span>Python</span><span>Excel</span><span>Desktop app</span></div></article>
-<!-- 📌 PROJECT: WH Auto Share V3.5 -->
-<article id="p2" class="t proj" data-c="py" data-a="up" style="--w:0.12s"><button class="shot" aria-label="Enlarge WH Auto Share V3.5"><img src="images/whatsapp.webp" data-t="WH Auto Share V3.5" alt="WH Auto Share V3.5"></button>
-  <h3>WH Auto Share V3.5<small>WhatsApp dispatcher</small></h3><p>Automates WhatsApp delivery of Excel images, files and text messages.</p><ul><li>3 target types: contacts, groups, broadcasts</li><li>4 send modes for text and media</li><li>No paid API, keeping costs low</li><li>Image previews and live tracking reduce errors</li></ul><div class="tags"><span>Python</span><span>WhatsApp</span><span>Excel</span></div></article>
-<!-- 📌 PROJECT: Python to App Builder -->
-<article id="p3" class="t proj" data-c="py" data-a="right" style="--w:0.24s"><button class="shot" aria-label="Enlarge Python to App Builder"><img src="images/app-builder.webp" data-t="Python to App Builder" alt="Python to App Builder"></button>
-  <h3>Python to App Builder<small>Script to EXE</small></h3><p>Turns Python scripts into Windows apps without typing any commands.</p><ul><li>4 guided steps from script to EXE</li><li>1 single-file executable option for sharing</li><li>Drag-and-drop input with custom icon selection</li><li>Live logs make build errors traceable</li></ul><div class="tags"><span>Python</span><span>Windows</span><span>EXE</span></div></article>
-<!-- 📌 PROJECT: One-click reporting -->
-<article id="p4" class="t proj" data-c="py" data-a="left" style="--w:0.0s"><button class="shot" aria-label="Enlarge One-click reporting"><img src="images/one-click.svg" data-t="One-click reporting" alt="One-click reporting"></button>
-  <h3>One-click reporting<small>Python and Excel</small></h3><p>One click turns raw files into updated masters and dashboards.</p><ul><li>Processes 2–3 raw files per run</li><li>Zero VBA macros needed for refresh</li><li>Removes repetitive copy-paste from recurring reports</li><li>Keeps master files consistent and current</li></ul><div class="tags"><span>Python</span><span>Excel</span><span>Reporting</span></div></article>
-<!-- 📌 PROJECT: Summer GRT optimisation -->
-<article id="p5" class="t proj" data-c="ops" data-a="up" style="--w:0.12s"><button class="shot" aria-label="Enlarge Summer GRT optimisation"><img src="images/summer-grt.svg" data-t="Summer GRT optimisation" alt="Summer GRT optimisation"></button>
-  <h3>Summer GRT optimisation<small>V-Bazaar, Sep to Oct 2025</small></h3><p>Led end-to-end stock transfers between retail stores and the warehouse.</p><ul><li>20,000 aged units returned in 20 days</li><li>2 teams aligned: retail and warehouse</li><li>Streamlined routes to cut freight costs</li><li>Standardised sorting to protect inventory accuracy</li></ul><div class="tags"><span>Supply chain</span><span>Reverse logistics</span><span>Inventory</span></div></article>
-  </div>
-  <dialog id="zoom"><img alt="Enlarged project image"></dialog>
-</section>
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║  🎓  [EDUCATION + EXPERIENCE]
-║  ✏️  One course = one <div>. One job = one <details>
-╚══════════════════════════════════════════════════════════════╝
--->
-<div class="cols" id="work">
-  <section><h2 data-a="left">Education</h2><div class="line">
-    <div class="t" data-a="left" style="--w:0.00s"><h3>MBA, Business Analytics &amp; Marketing</h3><small>Shri Ramswaroop Memorial University, 2023 to 2025. CGPA 7.5</small></div>
-    <div class="t" data-a="left" style="--w:0.12s"><h3>BBA, HR &amp; Finance</h3><small>Dr. Shakuntala Misra National University, 2019 to 2022. CGPA 6.5</small></div>
-    <div class="t" data-a="left" style="--w:0.24s"><h3>Intermediate, PCM</h3><small>Lucknow Model Public Inter College</small></div>
-  </div></section>
-  <section><h2 data-a="right">Experience</h2><div class="line">
-    <details class="t" data-a="right" style="--w:0.00s" open><summary><h3>Executive, Regenvo Mobile (Vivo-UP)<small>Feb 2026 to present, Lucknow</small></h3></summary><ul>
-      <li>End-to-end MIS reporting across 23 zones: daily, weekly, monthly and ad-hoc</li>
-      <li>Sales, inventory and stock movement across 100+ distributors</li>
-      <li>8–10 KPI dashboards for zonal targets and efficiency</li>
-      <li>Python reporting tools and a reusable app for the wider team</li></ul></details>
-    <details class="t" data-a="right" style="--w:0.12s"><summary><h3>Management Trainee, V-Bazaar Retail<small>Jun 2025 to Feb 2026, Gurugram</small></h3></summary><ul>
-      <li>Warehouse MIS and stock pipeline accuracy</li>
-      <li>Store allocation using historical regional sales</li>
-      <li>Sole lead: 20,000 units of aged stock returned in 20 days, with combined delivery and pickup routes</li></ul></details>
-  </div></section>
-</div>
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║  🏅  [CERTIFICATIONS]
-║  ✏️  To add one: copy a whole <article> ... </article> block
-║      below the last one and change the text. Cards stay centred.
-║
-║  Optional certificate link, paste inside the <article>:
-║  <a class="btn k" href="certificates/file.pdf" target="_blank" rel="noopener">View certificate</a>
-╚══════════════════════════════════════════════════════════════╝
--->
-<section id="certs"><h2 data-a="left">Certifications</h2>
-  <div class="certs">
-    <!-- 🏅 CERTIFICATE 1 -->
-    <article class="t cert" data-a="up"><span class="em" aria-hidden="true"><i>🏅</i></span><h3>IBM Certified Business Analyst</h3><small>IBM · April 2025</small></article>
-  </div>
-</section>
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║  🎮  [BEYOND WORK] Esports and writing
-║  ✏️  Add team, rank or sample lines inside <p>
-╚══════════════════════════════════════════════════════════════╝
--->
-<section id="beyond"><h2 data-a="left">Beyond work</h2>
-  <div class="two">
-    <div class="t" data-a="left"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 8h10a5 5 0 0 1 4.5 7c-1 3-3 3-5.500 0H8c-2.500 3-4.500 3-5.500 0A5 5 0 0 1 7 8zM7 10.500v3M5.500 12h3M16 11h.01M18 13h.01"/></svg></span><h3>Ex-esports player · Team IGL</h3><p>BGMI, CS:GO and CODM. I led my team as its IGL (in-game leader): calling the strategy, keeping everyone coordinated and making quick decisions under pressure, then reviewing our mistakes to play the next match better.</p><div class="tags" style="margin-top:14px"><span>Team leadership</span><span>In-game leader</span><span>Strategy calls</span><span>Quick decisions</span></div></div>
-    <div class="t" data-a="right"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l4-1L20 7l-3-3L5 16zM14 7l3 3"/></svg></span><h3>AI content writer</h3><p>I mostly write poems and short lines with AI tools, editing until the words feel right and match the scenery I imagine.</p><div class="tags" style="margin-top:14px"><span>Poems</span><span>Short lines</span><span>Imagery</span></div></div>
-  </div>
-</section>
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║  📬  [CONTACT] Links and message form
-║  ✏️  Email is in the script: const mail=
-╚══════════════════════════════════════════════════════════════╝
--->
-<section id="contact"><h2 data-a="left">Contact</h2>
-  <div class="two contact">
-    <div class="links">
-      <a class="t" data-a="left" style="--w:0.0s" href="https://www.linkedin.com/in/avinash-sharma-289844293/" target="_blank" rel="noopener"><span class="em" aria-hidden="true"><i>💼</i></span><b>LinkedIn</b><small>Connect with me</small></a>
-      <a class="t" data-a="left" style="--w:0.1s" href="https://github.com/avinashsharmaofficial" target="_blank" rel="noopener"><span class="em" aria-hidden="true"><i>💻</i></span><b>GitHub</b><small>See my code</small></a>
-      <a class="t" data-a="left" style="--w:0.2s" href="https://wa.me/918932081535" target="_blank" rel="noopener"><span class="em" aria-hidden="true"><i>💬</i></span><b>WhatsApp</b><small>Chat with me</small></a>
-      <a class="t" data-a="left" style="--w:0.3s" id="call" href="tel:+918932081535"><span class="em" aria-hidden="true"><i>📞</i></span><b>Call me</b><small>Show number</small></a>
-    </div>
-    <form class="t" id="form" data-a="right">
-      <h3><span class="em" aria-hidden="true"><i>📬</i></span>Send me a message</h3>
-      <input name="n" placeholder="Your name" aria-label="Your name" required>
-      <textarea name="m" rows="6" placeholder="Your message (role, project or question)" aria-label="Your message" required></textarea>
-      <div class="acts"><button class="btn">📨 Send with Gmail</button><button class="btn k" type="button" id="copy">📋 Copy Gmail address</button></div>
-    </form>
-  </div>
-</section>
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║  💡  [FOOTER]
-║  ✏️  Your motivation line, then the AI note
-╚══════════════════════════════════════════════════════════════╝
--->
-<footer data-a="up">
-  <p class="motto">If it can be done ethically, I’ll find a way. I love finding answers, making work smoother and error-free, and removing manual effort wherever I can.</p>
-  <p style="margin-top:12px;color:var(--mute)">This portfolio was built with creativity and AI alone, without writing code or learning UI/UX.</p>
-</footer>
-</main>
-<nav aria-label="Sections"><a href="#home">Home</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#work">Education</a><a href="#contact">Contact</a></nav>
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║  🎛️  [SCRIPT] Makes the buttons and animations work
-║  ✏️  Only edit the email and NODES, unless you know JavaScript
-╚══════════════════════════════════════════════════════════════╝
--->
+
+<footer>Copyright © <span id="year"></span> Kahaani Kinara | <a href="#/privacy">Privacy Policy</a> | <a href="#/terms">Terms and Conditions</a> | <a href="#/removal">Content Removal</a></footer>
+<a class="wa" id="wa" target="_blank" rel="noopener" aria-label="Follow our WhatsApp Channel"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.100-1.300A10 10 0 1 0 12 2Zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.800-.8 1-.3.2-.5.1c-.7-.3-1.400-.7-2-1.300-.5-.5-1-1.100-1.300-1.700-.1-.2 0-.4.1-.5l.4-.4.3-.5v-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.300-.2.300-.8.800-.8 2s.9 2.300 1 2.500c.1.2 1.700 2.700 4.200 3.700 1.500.6 2.100.7 2.800.6.500-.1 1.500-.6 1.700-1.200s.2-1.100.2-1.200c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
 <script>
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-// 📧 YOUR EMAIL AND PHONE
-const mail='avinashsharma.official3@gmail.com',phone='+91 89320 81535';
+/* ═══════════ 1. YOUR SETTINGS: fill these in ═══════════ */
+const CONFIG = {
+  WHATSAPP: "https://whatsapp.com/channel/0029VbAGV5tJf05dUlELvZ3L",
+  PORTFOLIO: "https://avinashsharmaofficial.github.io/",
+  LINKEDIN: "https://www.linkedin.com/in/avinash-sharma-289844293/",
+  EMAIL: "avinashsharma.official3@gmail.com"
+};
 
-// 🌗 theme
-const setTheme=t=>{root.dataset.theme=t;$('#theme').textContent=t==='dark'?'Light mode':'Dark mode'};
-let saved;try{saved=localStorage.getItem('look')}catch(e){}
-setTheme(saved||'light');
-$('#theme').onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';setTheme(t);try{localStorage.setItem('look',t)}catch(e){}};
+/* ═══════════ 2. YOUR WALLPAPERS: add as many as you like ═══════════
+   Put the picture files next to this page, then list them:
+   const WALLPAPERS = ["sunset.jpg", "rain.png", "us.jpg"];
+   While the list is empty, plain placeholders are shown. */
+const WALLPAPERS = [];
 
-// 🖼️ previews: if a picture file is missing, draw a stand-in so the preview never disappears
-function art(title){const bars=[60,95,75,130,110,165].map((h,i)=>`<rect x="${70+i*85}" y="${330-h}" width="50" height="${h}" rx="8" fill="url(#g)"/>`).join('');
-  return 'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5CBCA2"/><stop offset="1" stop-color="#5CBCA2"/></linearGradient></defs><rect width="640" height="400" fill="#E8F5F1"/>${bars}<text x="40" y="70" fill="#17201d" font-family="sans-serif" font-size="36" font-weight="700">${title}</text><text x="40" y="108" fill="#5CBCA2" font-family="sans-serif" font-size="20">Project preview</text></svg>`)}
-function guard(img){const fix=()=>{if(!img.src.startsWith('data:'))img.src=art(img.dataset.t)};img.addEventListener('error',fix);if(img.complete&&!img.naturalWidth)fix()}
-$$('.shot img').forEach(guard);
+/* Audio and video, for later: {type:"audio", title:"My poem", src:"poem.mp3"} */
+const MEDIA = [];
 
-// 📋 works list + preview, changes every 2.8 seconds
-const list=$$('#list a'),peek=$('#peek');let at=0,hold=false;
-peek.dataset.t='SheetGrid Studio';guard(peek);
-function pick(i){at=i;list.forEach((a,j)=>a.classList.toggle('on',i===j));peek.dataset.t=list[i].querySelector('b').textContent;peek.src=list[i].dataset.img;
-  peek.classList.remove('swap');void peek.offsetWidth;peek.classList.add('swap')}
-list.forEach((a,i)=>{a.onpointerenter=a.onfocus=()=>{hold=true;pick(i)};a.onpointerleave=a.onblur=()=>hold=false;a.onclick=()=>$('#filter [data-f=""]').click()});
-pick(0);if(!calm)setInterval(()=>{if(!hold)pick((at+1)%list.length)},2800);
+/* ═══════════ 3. YOUR WRITING (newest first) ═══════════
+   cat: "hindi" (Hindi poem), "english" (English poem), "quotes" or "other"
+   sub: one of CRITERIA (not needed for "other") */
+const CRITERIA = ["Love","Sad","Friendship","Life","Motivation"];
+const CATS = {hindi:"Hindi Poems",english:"English Poems",quotes:"Quotes",other:"Other"};
+const P = (cat,sub,title,body,date="2027-01-01") => ({cat,sub,title,body,date});
+const POSTS = [
+ P("hindi","Love","Khamoshi","Tum bole nahi, maine poocha nahi,\nphir bhi baat poori ho gayi.\nEk nazar ka hisaab rakha tha,\numr saari usi mein kho gayi."),
+ P("english","Love","Two cups","I set out two cups by habit,\nand one day you were there\nto hold the second."),
+ P("quotes","Love","Small things","Love is remembering how someone takes their tea."),
+ P("hindi","Sad","Khaali kursi","Shaam wahi hai, chai wahi hai,\nbas saamne ki kursi khaali hai."),
+ P("english","Sad","Unsent","I typed your name, then watched\nthe little cursor wait with me."),
+ P("quotes","Sad","Distance","Some people leave slowly, one late reply at a time."),
+ P("hindi","Friendship","Purane yaar","Saalon baad mile toh laga,\nkal hi toh ladai hui thi."),
+ P("english","Friendship","Bench","You did not fix a thing.\nYou sat beside me till it passed."),
+ P("quotes","Friendship","Real friend","A real friend hears the part you did not say."),
+ P("hindi","Life","Safar","Raasta lamba hai toh kya hua,\nkhidki wali seat bhi toh mili hai."),
+ P("english","Life","Morning","The kettle, the light, the same old street,\nand still, a brand new day."),
+ P("quotes","Life","Pace","You are allowed to grow quietly."),
+ P("hindi","Motivation","Phir se","Gira hoon, par ruka nahi,\naaj phir se chalna seekh raha hoon."),
+ P("english","Motivation","One step","Not the whole hill today,\njust the next stone."),
+ P("quotes","Motivation","Start","A small start beats a perfect plan."),
+ P("hindi","Love","Intezaar","Darwaza khula rakhte hain hum aaj bhi,\nhawa aati hai toh naam tera lagta hai.","2026-12-26"),
+ P("other","","Aakhri local","Raat ki aakhri local mein woh roz saamne waali seat par baithti thi.\n\nTeen mahine tak humne sirf khidki share ki. Ek din woh nahi aayi, aur mujhe pata chala ki safar lamba kise kehte hain.\n\nAgle hafte usne poocha, 'Meri seat rakhi thi?' Maine haan kaha."),
+ P("other","","Neela cup","Ghar mein do cup the. Neela uska tha.\n\nWoh shehar badal gayi, cup yahin reh gaya. Aaj uska message aaya: 'Chai banana, main raaste mein hoon.'","2026-12-30"),
+ P("other","","The borrowed umbrella","She lent me an umbrella outside the library and refused to give her name.\n\nI carried it for nine rainy days. On the tenth she tapped my shoulder and said it looked better on me, but she would like to share it.","2026-12-28")
+];
+const PER_PAGE = 6;
 
-// ✨ scroll animations + number count up
-function count(el){const m=el.textContent.match(/^(\d+)(.*)$/);if(!m)return;const t0=performance.now();
-  (function step(t){const p=Math.min(1,Math.max(0,(t-t0)/1200));el.textContent=Math.round(m[1]*p)+m[2];if(p<1)requestAnimationFrame(step)})(t0)}
-if('IntersectionObserver'in window&&!calm){
-  root.classList.add('js');
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.big').forEach(count);io.unobserve(e.target)}}),{threshold:.08});
-  $$('[data-a]').forEach(el=>io.observe(el));
-}else $$('h2,[data-a]').forEach(el=>el.classList.add('in'));
+/* ═══════════ 4. HELPERS ═══════════ */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+POSTS.forEach((p,i)=>p.id=i);
+const label = p => CATS[p.cat] + (p.sub ? " · " + p.sub : "");
+const card = p => `<article class="card"><div class="in"><div class="meta"><span>${esc(label(p))}</span></div>
+  <h3><a href="#/post/${p.id}">${esc(p.title)}</a></h3>
+  <p class="cut">${esc(p.body)}</p><a class="more" href="#/post/${p.id}">Read More</a></div></article>`;
 
-// 📏 progress line and active menu
-function scrolled(){const max=root.scrollHeight-innerHeight;$('#bar').style.transform=`scaleX(${max?scrollY/max:0})`;
-  let cur='home';['skills','projects','work','contact'].forEach(id=>{if($('#'+id).getBoundingClientRect().top<innerHeight*.45)cur=id});
-  if(scrollY>=max-4)cur='contact';$$('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+cur))}
-addEventListener('scroll',scrolled,{passive:true});scrolled();
-
-// 🔎 project filter + enlarge picture
-$$('#filter button').forEach(b=>b.onclick=()=>{$$('#filter button').forEach(o=>o.classList.toggle('on',o===b));
-  $$('[data-c]').forEach(p=>{p.hidden=!!b.dataset.f&&p.dataset.c!==b.dataset.f;p.classList.add('in')})});
-$$('.shot').forEach(b=>b.onclick=()=>{$('#zoom img').src=b.firstElementChild.src;$('#zoom').showModal()});
-$('#zoom').onclick=()=>$('#zoom').close();
-
-// 📞 and @ popups: click anywhere else (or press Esc) to close
-const pc=$('#pc'),call=$('#call');let open='';
-async function copy(text,b){const label=b.textContent;let ok=true;
-  try{await navigator.clipboard.writeText(text)}catch(e){const t=document.createElement('textarea');t.value=text;document.body.append(t);t.select();ok=document.execCommand('copy');t.remove()}
-  b.textContent=ok?'✓ Copied':text;setTimeout(()=>b.textContent=label,2500)}
-function show(k){open=open===k?'':k;pc.hidden=!open;
-  $$('[data-pc]').forEach(b=>{b.classList.toggle('on',b.dataset.pc===open);b.setAttribute('aria-expanded',b.dataset.pc===open)});
-  if(!open)return;
-  pc.innerHTML=open==='phone'
-    ?`<b>${phone}</b><a class="btn" href="tel:+918932081535">Call</a><a class="btn" href="https://wa.me/918932081535" target="_blank" rel="noopener">WhatsApp</a><button class="btn k" type="button">Copy number</button>`
-    :`<b>${mail}</b><a class="btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=${mail}" target="_blank" rel="noopener">Open Gmail</a><button class="btn k" type="button">Copy Gmail</button>`;
-  pc.querySelector('button').onclick=e=>copy(open==='phone'?phone:mail,e.currentTarget)}
-$$('[data-pc]').forEach(b=>b.onclick=()=>show(b.dataset.pc));
-const num=call.querySelector('small');
-call.onclick=e=>{if(num.textContent!==phone){e.preventDefault();num.textContent=phone}};
-document.addEventListener('pointerdown',e=>{
-  if(open&&!e.target.closest('#pc,[data-pc]'))show(open);
-  if(!call.contains(e.target))num.textContent='Show number'});
-addEventListener('keydown',e=>{if(e.key==='Escape'){if(open)show(open);num.textContent='Show number'}});
-$('#copy').onclick=e=>copy(mail,e.currentTarget);
-$('#form').onsubmit=e=>{e.preventDefault();const f=e.target.elements,who=f.n.value.trim();
-  const su=encodeURIComponent(`I ${who} here, contacting about `),body=encodeURIComponent(`Hello Avinash,\n\nI visited your portfolio and would like to connect.\n\n${f.m.value.trim()}\n\nI look forward to hearing from you.\n\nBest regards,\n${who}`);
-  window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${mail}&su=${su}&body=${body}`,'_blank','noopener')};
-
-// 🧠 SKILL SPHERE: [name, card group, what it covers]
-const NODES=[['Excel','bi','Dashboards, formulas and automation'],['Python','auto','Pandas, Selenium, CustomTkinter, openpyxl'],['Power BI','bi','Data visualisation'],['SQL','bi','Basics'],['MIS','bi','KPI scorecards and management reports'],['Automation','auto','Python and Excel tools that replace manual work'],['SCM','scm','Allocation, stock movement, reverse logistics'],['ERP + WMS','scm','Logic, V-Work and warehouse stock'],['Gen AI','auto','AI tools for automation'],['Docs + UAT','doc','BRD, FRD, SOPs, SWIs and UAT'],['Business','doc','Requirements, stakeholders, process optimisation'],['PowerPoint','bi','Advanced management decks']];
-const ec=$('#eng'),g=ec.getContext('2d');let w=0,h=0,sel=-1,hov=-1,group='',yaw=0,mx=0,my=0,clock=0,last=0,seen=true,screen=[],down=null,over=false;
-const pts=NODES.map((n,i)=>{const y=1-(i+.5)*2/NODES.length,r=Math.sqrt(1-y*y),a=i*2.39996;return[Math.cos(a)*r,y,Math.sin(a)*r]});
-const links=[];pts.forEach((a,i)=>pts.map((b,j)=>[Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2]),j]).sort((p,q)=>p[0]-q[0]).slice(1,4).forEach(([,j])=>{if(!links.some(l=>l[0]===j&&l[1]===i))links.push([i,j])}));
-function choose(k,i=-1){group=k;sel=i;$$('.sk').forEach(c=>c.classList.toggle('on',c.dataset.g===k));
-  $('#say').innerHTML=i<0?(k?'Highlighted on the sphere. Click the card again to show all.':''):`<b>${NODES[i][0]}</b> · ${NODES[i][2]}`;if(calm)draw(0)}
-$$('.sk').forEach(c=>{c.onclick=()=>choose(group===c.dataset.g&&sel<0?'':c.dataset.g);c.onkeydown=e=>{if(e.key==='Enter')c.click()}});
-function size(){const d=Math.min(2,devicePixelRatio||1);w=ec.clientWidth;h=ec.clientHeight;ec.width=w*d;ec.height=h*d;g.setTransform(d,0,0,d,0,0);if(calm)draw(0)}
-const lit=i=>!group||NODES[i][1]===group;
-function draw(t){
-  const dt=Math.min(.05,(t-last)/1000);last=t;if(!calm){clock+=dt;if(hov<0&&!down)yaw+=dt*(.25+mx*.9)}
-  g.clearRect(0,0,w,h);const light=root.dataset.theme==='light',X=w/2,Y=h*.47,R=Math.min(w*.34,h*.36);
-  // wave
-  const cols=Math.min(140,w/10|0);
-  for(let r=0;r<18;r++)for(let c=0;c<=cols;c++){const u=c/cols,d=r/17,x=u*w;let y=h*.55+d*h*.36+Math.sin(u*9+clock*1.3+r*.18)*(38-d*12)-Math.cos(u*6.28)*22+my*20;
-    if(over){const md=Math.hypot(x-(mx+.5)*w,y-(my+.5)*h);if(md<140)y-=(140-md)*.35}
-   
-    g.fillStyle=`hsla(${155+u*18},${light?42:45}%,${light?52:62}%,${(.2+(1-Math.abs(d-.45))*.55)*Math.min(1,Math.sin(u*Math.PI)*2.2)})`;g.fillRect(x,y,1+d*1.4,1+d*1.4)}
-  const cy=Math.cos(yaw),sy=Math.sin(yaw),p0=-.25+my*.6,cp=Math.cos(p0),sp=Math.sin(p0);
-  screen=pts.map(([a,b,c])=>{const x=a*cy-c*sy,z0=a*sy+c*cy,y=b*cp-z0*sp,z=b*sp+z0*cp,k=3/(3-z);return{x:X+x*R*k,y:Y+y*R*k,z,k}});
-  for(let i=0;i<3;i++){g.beginPath();g.ellipse(X,Y,R*1.25,R*(.28+i*.14),clock*(.15+i*.07)+i*2.1,0,7);g.strokeStyle=light?(i?'#5CBCA277':'#5CBCA2cc'):(i?'#5CBCA255':'#BFE6D9aa');g.lineWidth=i?1:2;g.stroke()}
-  g.lineWidth=1;links.forEach(([i,j],n)=>{const a=screen[i],b=screen[j];g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.strokeStyle=light?'#5CBCA255':'#BFE6D944';g.stroke();
-    const u=(clock*.35+n*.137)%1;g.beginPath();g.arc(a.x+(b.x-a.x)*u,a.y+(b.y-a.y)*u,2.2,0,7);g.fillStyle=light?'#5CBCA2':'#BFE6D9';g.fill()});
-  const orb=(x,y,r,a,b)=>{const q=g.createRadialGradient(x-r*.35,y-r*.4,r*.05,x,y,r);q.addColorStop(0,'#F9F9F9');q.addColorStop(.3,a);q.addColorStop(1,b);g.fillStyle=q;g.beginPath();g.arc(x,y,r,0,7);g.fill()};
-  orb(X,Y,R*.33*(1+Math.sin(clock*2)*.04),'#5CBCA2dd','#5CBCA255');
-  g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
-  screen.map((p,i)=>[p,i]).sort((a,b)=>a[0].z-b[0].z).forEach(([p,i])=>{const on=i===sel||i===hov||(group&&lit(i)),r=(on?20:14)*p.k*(w<500?.8:1);
-    g.globalAlpha=lit(i)?.65+(p.z+1)*.175:.18;orb(p.x,p.y,r,on?'#BFE6D9':light?'#5CBCA2':'#5CBCA2',on?(light?'#5CBCA2':'#5CBCA2'):'#5CBCA2');
-    g.font=`600 ${Math.round((w<500?11:13)*p.k)}px "Inter Tight",sans-serif`;g.lineWidth=4;g.strokeStyle=light?'#E8F5F1':'#121514';g.strokeText(NODES[i][0],p.x,p.y+r+11);g.fillStyle=light?'#17201d':'#F4F6F5';g.fillText(NODES[i][0],p.x,p.y+r+11)});
-  g.globalAlpha=1}
-function hit(e){const r=ec.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;mx=x/r.width-.5;my=y/r.height-.5;
-  let best=-1,bz=-9;screen.forEach((p,i)=>{if(Math.hypot(p.x-x,p.y-y)<28&&p.z>bz){best=i;bz=p.z}});return best}
-ec.onpointermove=e=>{over=true;const i=hit(e);if(down){yaw-=(e.clientX-down.x)*.008;down.moved+=Math.abs(e.clientX-down.x);down.x=e.clientX}else{hov=i;ec.style.cursor=i<0?'grab':'pointer'}};
-ec.onpointerdown=e=>{down={x:e.clientX,moved:0};ec.setPointerCapture(e.pointerId)};
-ec.onpointerup=e=>{const i=hit(e);if(down&&down.moved<8&&i>=0)choose(NODES[i][1],i);down=null};
-ec.onpointerleave=ec.onpointercancel=()=>{down=null;hov=-1;mx=my=0;over=false};
-
-// 🌌 background dots
-const M={x:-999,y:-999};
-// 🔢 BACKGROUND SYMBOLS: add or remove any
-const GLYPHS=['0','1','2','3','5','7','9','+','−','×','÷','=','%','Σ','√','π','μ','<','>','{ }','#','fx','01'];
-const cv=$('#fx'),cx=cv.getContext('2d');let P=[],W=0,H=0;
-function fit(){size();const again=innerWidth!==W;W=cv.width=innerWidth;H=cv.height=innerHeight;const r=Math.random;
-  if(again)P=Array.from({length:Math.min(130,W*H/9000|0)},()=>({x:r()*W,y:r()*H,v:6+r()*16,s:11+r()*5,c:GLYPHS[r()*GLYPHS.length|0]}))}
-addEventListener('resize',fit);fit();
-if('IntersectionObserver'in window)new IntersectionObserver(es=>seen=es[0].isIntersecting).observe(ec);
-let prev=0;
-(function frame(t){const dt=Math.min(.05,(t-prev)/1000);prev=t;cx.clearRect(0,0,W,H);
-  cx.strokeStyle='#5CBCA255';cx.fillStyle=root.dataset.theme==='light'?'#5CBCA28c':'#BFE6D944';
-  P.forEach(p=>{const dx=p.x-M.x,dy=p.y-M.y,q=Math.hypot(dx,dy);
-    if(q&&q<150){p.x+=dx/q*(150-q)*dt*2.5;p.y+=dy/q*(150-q)*dt*2.5;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(M.x,M.y);cx.stroke()}
-    p.x=(p.x+W)%W;p.y=(p.y-p.v*dt+H)%H;cx.font=`500 ${p.s}px ui-monospace,Consolas,monospace`;cx.fillText(p.c,p.x,p.y)});
-  if(seen)draw(t);if(!calm)requestAnimationFrame(frame)})(0);
-// 🖱️ glow, ring, click burst and card tilt follow the mouse
-if(!calm){
-  addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;M.x=e.clientX;M.y=e.clientY;
-    const at=`${M.x}px ${M.y}px`;$('#glow').style.translate=at;$('#ring').style.translate=at;
-    $('#ring').style.scale=e.target.closest('a,button,summary,.sk,#eng')?1.6:1});
-  document.addEventListener('mouseleave',()=>{M.x=M.y=-999;$('#glow').style.translate=$('#ring').style.translate='-999px -999px'});
-  addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;
-    P.forEach(p=>{const dx=p.x-e.clientX,dy=p.y-e.clientY,q=Math.hypot(dx,dy);if(q&&q<220){p.x+=dx/q*(220-q)*.5;p.y+=dy/q*(220-q)*.5}})});
-  $$('.t').forEach(el=>{
-    el.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
-      el.style.setProperty('--mx',x*100+'%');el.style.setProperty('--my',y*100+'%');
-      if(el.matches('form,details,.proj'))return;const rx=.5-y,ry=x-.5,len=Math.hypot(rx,ry)||1;
-      el.style.setProperty('--ax',`${rx/len} ${ry/len} 0`);el.style.setProperty('--ang',Math.min(7,len*(r.width>500?5:12))+'deg')});
-    el.addEventListener('pointerleave',()=>el.style.removeProperty('--ang'));
-  });
+function listing(title, list, base, page){
+  const pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
+  page = Math.min(Math.max(1, page || 1), pages);
+  const nums = Array.from({length:pages}, (_,i)=>`<a class="${i+1===page?"on":""}" href="${base}/${i+1}">${i+1}</a>`).join("");
+  return `<h2 class="head">${esc(title)}</h2><div class="grid">${list.slice((page-1)*PER_PAGE, page*PER_PAGE).map(card).join("") || "<p>Nothing found yet.</p>"}</div>
+  ${pages>1 ? `<nav class="pager">${page>1?`<a href="${base}/${page-1}">« Prev</a>`:""}${nums}${page<pages?`<a href="${base}/${page+1}">Next »</a>`:""}</nav>` : ""}`;
 }
-if(calm)$('#theme').addEventListener('click',()=>{draw(0)});
+
+/* ═══════════ 5. WALLPAPERS ═══════════ */
+function placeholder(n){
+  const [a,b] = [["#6d2e46","#d98f89"],["#1f3a5f","#78a6c8"],["#3f5e4b","#c9b458"]][n];
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="1200" height="800" fill="url(#g)"/><text x="600" y="420" text-anchor="middle" font-family="Georgia" font-size="64" fill="#fff">Your wallpaper ${n+1}</text></svg>`;
+  return {src:"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg), name:`wallpaper-${n+1}.svg`};
+}
+const walls = WALLPAPERS.length ? WALLPAPERS.map(f=>({src:f, name:f.split("/").pop()})) : [0,1,2].map(placeholder);
+let at = 0, picked = false;
+function carousel(){
+  const el = $("#walls"); if(!el) return;
+  const n = walls.length, get = i => walls[(i%n+n)%n];
+  el.innerHTML = `<div class="stage">${[-1,0,1].map(d=>`<div class="slide"><img src="${esc(get(at+d).src)}" alt="Wallpaper" data-move="${d}"></div>`).join("")}</div>
+  <div class="bar"><span><button class="btn" data-move="-1" aria-label="Previous">‹</button> ${(at%n+n)%n+1} / ${n} <button class="btn" data-move="1" aria-label="Next">›</button></span>
+  <a class="btn dl" style="visibility:${picked?"visible":"hidden"}" href="${esc(get(at).src)}" download="${esc(get(at).name)}">Download</a></div>`;
+  let x = null;
+  el.firstChild.ontouchstart = e => x = e.touches[0].clientX;
+  el.firstChild.ontouchend = e => { const d = e.changedTouches[0].clientX - x; if(Math.abs(d)>50){ at += d<0?1:-1; picked=false; carousel(); } };
+}
+document.addEventListener("click", e=>{
+  const m = e.target.dataset.move; if(m===undefined) return;
+  picked = m==="0"; at += +m; carousel();
+});
+
+/* ═══════════ 6. SEARCH: looks at everything ═══════════ */
+const words = p => [p.title, p.body, CATS[p.cat], p.sub,
+  p.cat==="hindi" ? "shayari kavita poetry" : "", p.cat==="english" ? "poetry" : "",
+  p.body.length<90 ? "short" : ""].join(" ").toLowerCase();
+const stem = w => w.length>3 ? w.replace(/s$/,"") : w;
+const match = (text, q) => q.toLowerCase().split(/\s+/).filter(Boolean).every(w=>text.includes(stem(w)));
+
+/* ═══════════ 7. PAGES ═══════════ */
+const TEXT = {
+  privacy:["Privacy Policy",`This site has no database. Writing you send reaches us by email, and we may publish it with your pen name. Do not include private details. This page loads a font from Google Fonts. To remove something you sent, write to <a href="mailto:${CONFIG.EMAIL}">${CONFIG.EMAIL}</a>.`],
+  terms:["Terms and Conditions","Send only your own writing and change real names. No abuse, hate or adult content. We may edit or remove anything sent to us."],
+  removal:["Content Removal",`To ask for something to be removed, write to <a href="mailto:${CONFIG.EMAIL}">${CONFIG.EMAIL}</a> with its title and your reason.`]
+};
+function category(cat, sub, page){
+  const list = POSTS.filter(p=>p.cat===cat && (!sub || p.sub===sub));
+  const chips = cat==="other" ? "" : `<div class="chips">${["",...CRITERIA].map(c=>`<a class="${c===sub?"on":""}" href="#/c/${cat}/${c||"all"}">${c||"All"}</a>`).join("")}</div>`;
+  $("#main").innerHTML = chips + listing(CATS[cat] + (sub?" · "+sub:""), list, `#/c/${cat}/${sub||"all"}`, page);
+}
+function mediaPage(){
+  $("#main").innerHTML = `<h2 class="head">Audio and Video</h2>` + (MEDIA.map(m=>`<h3>${esc(m.title)}</h3><${m.type==="video"?"video":"audio"} controls preload="metadata" style="max-width:100%" src="${esc(m.src)}"></${m.type==="video"?"video":"audio"}>`).join("") || "<p>Coming soon. Poems and quotes in audio and video will appear here.</p>");
+}
+function submitPage(){
+  const options = ["Hindi Poem","English Poem","Quote"].flatMap(k=>CRITERIA.map(c=>k+" · "+c)).concat("Other");
+  $("#main").innerHTML = `<div class="page"><h1>Send your writing</h1><p>Send only your own writing and change real names. The button opens your email app with it filled in. Press send there.</p>
+  <form id="story"><input name="name" placeholder="Pen name" maxlength="40" required><select name="section" aria-label="Category">${options.map(v=>`<option>${v}</option>`).join("")}</select><input name="title" placeholder="Title" maxlength="80" required><textarea name="body" placeholder="Your writing" maxlength="8000" style="min-height:220px" required></textarea><p><label><input type="checkbox" required>I wrote this and it may be published</label></p><button class="btn">Send by email</button></form>
+  <p>If no email app opens, write to ${CONFIG.EMAIL}.</p></div>`;
+  $("#story").onsubmit = e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(e.target));
+    location.href = `mailto:${CONFIG.EMAIL}?subject=${encodeURIComponent("Writing: "+d.title)}&body=${encodeURIComponent(`Pen name: ${d.name}\nCategory: ${d.section}\n\n${d.body}\n\nI wrote this and it may be published.`)}`;
+  };
+}
+function searchPage(q, page){
+  const extra = [];
+  if(match("wallpaper image photo picture dp", q)) extra.push('<a href="#/">Wallpapers on the home page</a>');
+  if(match("audio video", q)) extra.push('<a href="#/media">Audio and Video</a>');
+  const found = POSTS.filter(p=>match(words(p), q));
+  $("#main").innerHTML = extra.map(x=>`<p>${x}</p>`).join("") + (found.length || !extra.length ? listing("Search: "+q, found, "#/search/"+encodeURIComponent(q), page) : "");
+}
+
+/* ═══════════ 8. ROUTER ═══════════ */
+function route(){
+  const [page="", a="", b="", c=""] = location.hash.replace(/^#\/?/,"").split("/").map(decodeURIComponent);
+  if(page==="c" && CATS[a]) category(a, CRITERIA.includes(b)?b:"", +c);
+  else if(page==="search") searchPage(a, +b);
+  else if(page==="post" && POSTS[a]){ const p = POSTS[a]; $("#main").innerHTML = `<div class="page"><h1>${esc(p.title)}</h1><div class="meta">${esc(label(p))} · ${p.date}</div><div class="poem">${esc(p.body)}</div><a href="#/c/${p.cat}">More ${CATS[p.cat]}</a></div>`; }
+  else if(page==="media") mediaPage();
+  else if(page==="submit") submitPage();
+  else if(page==="contact"){ $("#main").innerHTML = `<div class="page"><h1>Contact</h1><p>Write to <a href="mailto:${CONFIG.EMAIL}">${CONFIG.EMAIL}</a>.</p><h2>Stay connected</h2><div class="links" data-links></div></div>`; links(); }
+  else if(TEXT[page]) $("#main").innerHTML = `<div class="page"><h1>${TEXT[page][0]}</h1><p>${TEXT[page][1]}</p></div>`;
+  else {
+    const n = +a || 1;
+    $("#main").innerHTML = (n===1 ? '<h2 class="head">Wallpapers</h2><div id="walls"></div>' : "") + listing("Latest", POSTS, "#/home", n);
+    carousel();
+  }
+}
+function links(){
+  const list = [["WHATSAPP","Follow our WhatsApp Channel","btn green"],["PORTFOLIO","My Portfolio","btn"],["LINKEDIN","My LinkedIn","btn"]]
+    .map(([k,t,c])=>`<a class="${c}" href="${esc(CONFIG[k])}" target="_blank" rel="noopener">${t}</a>`).join("");
+  document.querySelectorAll("[data-links]").forEach(el=>el.innerHTML=list);
+}
+$("#search").onsubmit = e => { e.preventDefault(); const q = e.target.q.value.trim(); location.hash = q ? "#/search/"+encodeURIComponent(q) : "#/"; };
+window.addEventListener("hashchange", ()=>{ picked=false; route(); scrollTo(0,0); });
+
+(function start(){
+  const menu = (cat) => `<div class="menu"><a href="#/c/${cat}">${CATS[cat]} ▾</a><div class="drop">${CRITERIA.map(c=>`<a href="#/c/${cat}/${c}">${c}</a>`).join("")}</div></div>`;
+  $("#nav").innerHTML = '<div class="menu"><a href="#/">Home</a></div>' + ["hindi","english","quotes"].map(menu).join("") +
+    ["c/other|Other","media|Audio and Video","submit|Submit","contact|Contact"].map(x=>{const [h,t]=x.split("|"); return `<div class="menu"><a href="#/${h}">${t}</a></div>`;}).join("");
+  $("#cats").innerHTML = Object.entries(CATS).map(([k,v])=>`<li><a href="#/c/${k}">${v}</a></li>`).join("") + '<li><a href="#/media">Audio and Video</a></li>';
+  $("#year").textContent = new Date().getFullYear();
+  $("#ticker").innerHTML = `💘 Discover: <a href="#/post/0">${esc(POSTS[0].title)}</a>`;
+  $("#wa").href = CONFIG.WHATSAPP;
+  links(); route();
+})();
 </script>
 </body>
 </html>
