@@ -57,6 +57,28 @@ small{display:block;color:var(--mute);font-size:.88rem}
 [data-theme=light] .motto{color:var(--ink);background:none;animation:none}
 .certs{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;padding:14px 0 6px}
 .cert{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;width:min(100%,320px);padding:32px 24px}
+/* 🚀 FIRST SCREEN */
+.hero{position:relative;height:min(92svh,860px);min-height:660px;border-radius:28px;overflow:hidden;border:1px solid var(--line)}
+.face{position:absolute;inset:0 auto 0 0;width:54%}
+.face img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(1);-webkit-mask:linear-gradient(90deg,#000 60%,transparent);mask:linear-gradient(90deg,#000 60%,transparent)}
+.tab{position:absolute;left:0;top:0;background:var(--bg);padding:16px 28px 18px 22px;border-radius:0 0 28px 0;font-weight:500}
+.cvtop{position:absolute;left:180px;top:14px;z-index:3}
+.works{position:absolute;top:80px;right:4%;width:39%;z-index:2}
+.works p.h{font-size:2.2rem;font-weight:600}.works sup{font-size:.4em;color:var(--or)}
+.works a{display:flex;justify-content:space-between;align-items:center;gap:12px;height:48px;padding:0 14px;border-bottom:1px solid var(--line);border-radius:10px;transition:padding .25s}
+.works b{font-weight:500}.works a.on{background:var(--grad);color:var(--on);padding-left:26px}.works a.on small{color:var(--on)}
+#peek{display:block;width:clamp(190px,calc((100svh - 540px)*1.6),330px);aspect-ratio:16/10;object-fit:cover;object-position:top;margin:18px 12px 0 auto;border-radius:14px;border:2px solid var(--or);background:#1b1f1e;box-shadow:0 20px 45px #0008;rotate:3deg}
+#peek.swap{animation:swap .5s ease-out}@keyframes swap{from{opacity:0;translate:30px 0;scale:.92}}
+.name{position:absolute;left:clamp(20px,12%,180px);bottom:96px;z-index:2;font-size:clamp(3.8rem,8.4vw,8rem);font-weight:600;line-height:.95;letter-spacing:-.04em}
+.name span{display:block;animation:rise .8s both}.name em{color:var(--or);animation-delay:.15s}
+@keyframes rise{from{opacity:0;translate:0 40px}}
+.facts{position:absolute;left:26px;bottom:18px;display:flex;gap:36px;align-items:center;z-index:2;font-weight:500}
+.orbs{position:absolute;right:22px;bottom:18px;display:flex;gap:10px;align-items:flex-end;z-index:2}
+.orbs>a,.orbs>button{width:52px;height:52px;border-radius:50%;display:grid;place-content:center;text-align:center;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:1.05rem;transition:translate .2s,border-color .2s}
+.orbs>:hover{translate:0 -5px;border-color:var(--or)}.orbs>.on{background:var(--or);color:var(--on)}
+.orbs>.cta{width:100px;height:100px;background:var(--grad);border:0;color:var(--on);font-size:1rem}
+#pc{position:absolute;right:22px;bottom:130px;z-index:4;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--or);box-shadow:0 20px 60px #0007;max-width:calc(100% - 28px);animation:swap .25s ease-out}
+#pc b{display:block;margin-bottom:12px;overflow-wrap:anywhere}#pc .btn{padding:7px 15px;margin:0 6px 6px 0;font-size:.9rem}
 /* 👤 ABOUT + NUMBERS */
 .about{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin-top:22px}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -108,6 +130,9 @@ input:focus,textarea:focus{border-color:var(--or)}
 footer{margin-top:60px;text-align:center}
 .motto{font-size:1.2rem;font-weight:600;max-width:640px;margin:auto;background:linear-gradient(90deg,var(--ink),var(--hot),var(--sand),var(--ink)) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
 /* 🧭 MENU, THEME BUTTON, PROGRESS LINE */
+nav{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);display:flex;gap:2px;padding:6px;border-radius:99px;background:#1b1f1e;color:#F4F6F5;border:1px solid #ffffff24;z-index:5;white-space:nowrap}
+nav a{padding:8px 13px;border-radius:99px;font-size:14px}nav a.on{background:var(--grad);color:#121514}
+#theme{position:absolute;top:28px;right:calc(max(0px,50vw - 660px) + clamp(12px,3vw,40px) + 16px);z-index:6;padding:7px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
 #bar{position:fixed;top:0;left:0;width:100%;height:3px;background:var(--grad);transform-origin:left;transform:scaleX(0);z-index:9}
 /* ✨ SCROLL ANIMATIONS: add data-a="up", "left", "right" or "zoom" to anything */
 .js [data-a]{opacity:0;transition:opacity .7s var(--w,0s),transform .7s cubic-bezier(.2,.9,.3,1.2) var(--w,0s),translate .25s,border-color .25s,box-shadow .25s}
@@ -116,84 +141,14 @@ footer{margin-top:60px;text-align:center}
 /* 📱 PHONE AND TABLET */
 @media(max-width:1100px){.four{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){
-.about,.cols,.two{grid-template-columns:1fr}.cols{gap:0}#eng{height:390px}}
+.hero{height:auto;min-height:0;display:flex;flex-direction:column}
+.face{position:relative;width:100%;height:58svh}.face img{-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}
+.name{position:relative;left:auto;bottom:auto;margin:-.8em 18px 0;font-size:clamp(3.4rem,17vw,6.5rem);order:1}
+.works{position:static;width:auto;margin:26px 14px 0;order:2}.facts{position:static;margin:22px 22px 0;flex-wrap:wrap;gap:22px;order:3}
+.orbs{position:static;margin:22px 10px;justify-content:center;gap:8px;order:4}.orbs>a,.orbs>button{width:46px;height:46px}.orbs>.cta{width:90px;height:90px}
+#pc{position:static;order:5;margin:0 14px 18px}
+.about,.cols,.two{grid-template-columns:1fr}.cols{gap:0}#eng{height:390px}nav a{padding:8px 9px;font-size:13px}}
 @media(max-width:560px){.four{grid-template-columns:1fr}}
-/* 🖥️ FULL-SCREEN LAYOUT, NO BOXES */
-:root{--rail:190px}
-html{font-size:clamp(16px,.5vw + 10px,21px);scroll-padding-top:0}
-body{font-size:1rem;padding:0 0 0 var(--rail)}
-main{width:100%;max-width:none;margin:0;padding:0}
-.pg{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,3.5vw,64px)}
-h2{margin:0 0 24px;font-size:clamp(2.2rem,4.5vw,4.2rem)}h2::after{display:none}
-.t,.t:hover,.sk.on,[data-theme=light] .stats .t{background:none;border:0;box-shadow:none}
-.sk.on{background:var(--tint)}
-.chips button,.tags span,.em,.btn.k,.acts .btn.k{border:0;background:var(--tint)}.chips .on{background:var(--grad)}
-input,textarea{border:0;background:#5CBCA21f}
-.hero{flex-direction:row;align-items:stretch;justify-content:space-between;gap:4vw}
-.intro{flex:1.3;display:flex;flex-direction:column;justify-content:center;gap:28px}
-.name{font-size:clamp(3.8rem,9vw,12rem);font-weight:600;line-height:.95;letter-spacing:-.04em}.name span{display:block}.name em{color:var(--or)}
-.bio{font-size:1.25rem}.facts{display:flex;flex-wrap:wrap;gap:48px;font-size:1.2rem;font-weight:500}
-.side{flex:1;display:flex;flex-direction:column;gap:20px}
-.face{flex:1;min-height:0;position:relative}.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(1);-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}
-.face:has(img[hidden]){display:none}
-.stats{flex:1;align-content:stretch}.stats .t{display:flex;flex-direction:column;justify-content:center}.stats .big{font-size:clamp(2.8rem,6vw,7rem)}
-.stage{margin:0;width:100%}#eng{height:58vh;min-height:390px}
-.pgrid{display:flex;flex-wrap:wrap;gap:24px}.proj{flex:1 1 30%;min-width:min(100%,340px)}
-.shot{aspect-ratio:auto;height:clamp(200px,34vh,420px);background:none}
-.cols.pg{display:grid;align-content:stretch;gap:4vw}.cols section{display:flex;flex-direction:column;justify-content:center;gap:8px}
-.certs{justify-content:flex-start}.cert{width:100%;flex-direction:row;text-align:left;padding:16px}
-#beyond .two,.two.contact{flex:1}#beyond .two>.t{display:flex;flex-direction:column;justify-content:center;font-size:1.25rem}#beyond .tags{justify-content:flex-start}
-footer{margin-top:32px}.motto{max-width:none}
-nav{position:fixed;inset:0 auto 0 0;width:var(--rail);display:flex;flex-direction:column;gap:6px;padding:12px;background:var(--card);z-index:10}
-nav a{flex:1;display:flex;align-items:center;padding:0 16px;border-radius:12px;font-weight:600}nav a:hover{background:var(--tint)}nav a.on{background:var(--grad);color:#121514}
-#theme{padding:14px;border-radius:12px;background:var(--tint);flex:none}
-#bar{left:var(--rail)}
-@media(max-width:900px){
-:root{--rail:0px}body{padding-bottom:70px}
-nav{inset:auto 0 0 0;width:auto;flex-direction:row;overflow-x:auto;padding:6px}nav a,#theme{flex:none;padding:9px 11px;font-size:13px;white-space:nowrap}
-.hero{flex-direction:column}.face{flex:none;height:45svh}.cols.pg{grid-template-columns:1fr}.cert{flex-direction:column;text-align:center}}
-/* 💊 SLIM MENU + ☀️🌙 */
-:root{--rail:112px}
-nav{inset:50% auto auto 10px;translate:0 -50%;width:auto;padding:5px;gap:1px;border-radius:22px;background:#1b1f1e;color:#F4F6F5;border:1px solid #ffffff24}
-nav a{flex:none;justify-content:center;padding:5px 9px;border-radius:99px;font-size:12px;font-weight:500}
-#bar{left:0}
-#theme{position:fixed;top:16px;right:18px;z-index:11;width:7mm;height:7mm;padding:0;border-radius:50%;display:grid;place-content:center;background:#1b1f1e;color:#BFE6D9}
-#theme::after{content:"";position:absolute;inset:-9px}
-#theme svg{width:4.8mm;height:4.8mm;fill:currentColor;stroke:currentColor;stroke-width:2;stroke-linecap:round}
-#theme .sun,[data-theme=light] #theme .moon{display:none}[data-theme=light] #theme .sun{display:block}
-/* 🏠 HOME */
-.hero.pg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-content:center;align-items:center;gap:28px 4vw}
-.intro{gap:18px}.name{font-size:clamp(3.4rem,6.5vw,8rem)}
-.intro .face{flex:none;height:auto;width:clamp(100px,9vw,160px);aspect-ratio:1;border-radius:50%;overflow:hidden}.intro .face img{-webkit-mask:none;mask:none}
-.works p.h{font-size:2rem;font-weight:600}.works sup{font-size:.4em;color:var(--or)}
-.works a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 14px;border-radius:10px}.works a.on{background:var(--tint);box-shadow:inset 3px 0 var(--or)}
-#peek{display:block;width:100%;height:30vh;min-height:180px;object-fit:cover;object-position:top;border-radius:14px;margin-top:12px}
-#peek.swap{animation:fade .5s}@keyframes fade{from{opacity:.3}}
-.stats{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1fr 1.7fr;align-items:end;gap:24px}.stats .t{display:block;padding:0}
-.stats .big{font-size:clamp(2.2rem,3.8vw,4.5rem)}.stats .t:last-child .big{font-size:clamp(3rem,6vw,7rem)}
-/* 🔗 LINK CIRCLE */
-.chain{position:absolute;top:26px;right:26px;z-index:2;width:34px;height:34px;border-radius:50%;display:grid;place-content:center;background:#1b1f1e;color:#BFE6D9}
-.chain svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}.chain:hover{background:var(--or);color:#121514}
-.chain[href=""]{opacity:.5;pointer-events:none}.cert .chain{position:static;flex:none;margin-left:auto}
-/* 🎚️ CALMER MOTION */
-#ring,#glow,.shot::after{display:none}#fx{opacity:.22}
-.ic,.line::before,.line>*::after,.motto,.in .tags span{animation:none}
-.t{rotate:none}.t:hover,.btn:hover,.tags span:hover{translate:0}.tags span:hover{background:var(--tint);color:inherit}.proj:hover .shot img{scale:1.02}
-.js [data-a]{transition:opacity .5s,transform .5s ease-out}.js [data-a]:not(.in){transform:translateY(12px)}
-/* 📐 UNEQUAL WIDTHS, ALIGNED ROWS */
-@media(min-width:901px){
-.four,.pgrid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px 32px}
-.sk:nth-child(1),.sk:nth-child(4){grid-column:span 7}.sk:nth-child(2),.sk:nth-child(3){grid-column:span 5}
-.proj{min-width:0;grid-column:span 4}#p1{grid-column:span 7}#p2{grid-column:span 5}
-.shot{height:28vh}#p1 .shot,#p2 .shot{height:44vh}
-.cols.pg{grid-template-columns:3fr 2fr;align-content:center;align-items:start;gap:6vw}.cols section{justify-content:flex-start}
-#beyond .two{grid-template-columns:3fr 2fr;gap:6vw}
-.two.contact{grid-template-columns:2fr 3fr;gap:5vw}
-.links{display:flex;flex-direction:column;justify-content:center;gap:10px}.links .t{flex-direction:row;justify-content:flex-start;text-align:left;gap:16px}
-}
-@media(max-width:900px){:root{--rail:0px}
-nav{inset:auto auto 10px 50%;translate:-50% 0;max-width:calc(100% - 12px);border-radius:99px}nav a{padding:7px 8px}
-.hero.pg{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}h2::after{scale:1 1}}
 </style>
 </head>
@@ -202,19 +157,16 @@ nav{inset:auto auto 10px 50%;translate:-50% 0;max-width:calc(100% - 12px);border
 <div id="glow" aria-hidden="true"></div><div id="ring" aria-hidden="true"></div>
 <div id="bar"></div>
 <main>
+<button id="theme"></button>
 <!--
 ╔══════════════════════════════════════════════════════════════╗
 ║  🚀  [HERO] Photo, works list with preview, name, round buttons
 ║  ✏️  Photo file: images/portrait.jpg
 ╚══════════════════════════════════════════════════════════════╝
 -->
-<section class="hero pg" id="home">
-  <div class="intro">
-  <div class="face"><img src="images/portrait.jpg" alt="Portrait of Avinash Sharma" onerror="this.hidden=true"></div>
-  <h1 class="name"><span>Avinash</span> <span><em>Sharma</em></span></h1>
-  <div class="bio" id="about"><p>I turn sales and inventory data into decisions people can act on. At Vivo-UP, I run MIS reporting and build Python and Excel tools that cut out repetitive work. An MBA in Business Analytics helps me connect the numbers to the business.</p><p style="margin-top:16px"><a class="btn" href="Avinash_Sharma_Resume.pdf" download>Download résumé</a></p></div>
-  <div class="facts"><p><small>Currently</small>MIS Executive, Vivo-UP</p><p><small>Based in</small>Lucknow, India</p></div>
-  </div>
+<section class="hero" id="home">
+  <div class="face"><img src="images/portrait.jpg" alt="Portrait of Avinash Sharma" onerror="this.hidden=true"><a class="tab" href="#about">About me ↘</a></div>
+  <a class="btn cvtop" href="Avinash_Sharma_Resume.pdf" download>Résumé ↓</a>
   <div class="works">
     <p class="h">Works <sup>(5)</sup></p>
     <ul id="list">
@@ -226,12 +178,16 @@ nav{inset:auto auto 10px 50%;translate:-50% 0;max-width:calc(100% - 12px);border
     </ul>
     <img id="peek" alt="Project preview" src="images/sheetgrid.webp">
   </div>
-  <div class="stats">
-    <div class="t" data-a="zoom"><div class="big">23</div>zones reported</div>
-    <div class="t" data-a="zoom" style="--w:.1s"><div class="big">100+</div>distributors monitored</div>
-    <div class="t" data-a="zoom" style="--w:.2s"><div class="big">2L+</div>rows analysed</div>
-    <div class="t" data-a="zoom" style="--w:.3s"><div class="big">20K</div>units returned in 20 days</div>
+  <h1 class="name"><span>Avinash</span> <span><em>Sharma</em></span></h1>
+  <div class="facts"><p><small>Currently</small>MIS Executive, Vivo-UP</p><p><small>Based in</small>Lucknow, India</p></div>
+  <div class="orbs">
+    <a href="https://www.linkedin.com/in/avinash-sharma-289844293/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+    <a href="https://github.com/avinashsharmaofficial" target="_blank" rel="noopener" aria-label="GitHub">Git</a>
+    <button type="button" data-pc="phone" aria-label="Show phone number" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></button>
+    <button type="button" data-pc="mail" aria-label="Show Gmail address" aria-expanded="false">@</button>
+    <a class="cta" href="#contact">Let’s talk</a>
   </div>
+  <div id="pc" hidden></div>
 </section>
 <!--
 ╔══════════════════════════════════════════════════════════════╗
@@ -239,13 +195,22 @@ nav{inset:auto auto 10px 50%;translate:-50% 0;max-width:calc(100% - 12px);border
 ║  ✏️  Edit the sentences inside <p>
 ╚══════════════════════════════════════════════════════════════╝
 -->
+<div class="about" id="about">
+  <div class="t" data-a="left"><h3>About me</h3><p>I turn sales and inventory data into decisions people can act on. At Vivo-UP, I run MIS reporting and build Python and Excel tools that cut out repetitive work. An MBA in Business Analytics helps me connect the numbers to the business.</p><p style="margin-top:16px"><a class="btn" href="Avinash_Sharma_Resume.pdf" download>Download résumé</a></p></div>
+  <div class="stats">
+    <div class="t" data-a="zoom"><div class="big">23</div>zones reported</div>
+    <div class="t" data-a="zoom" style="--w:.1s"><div class="big">100+</div>distributors monitored</div>
+    <div class="t" data-a="zoom" style="--w:.2s"><div class="big">2L+</div>rows analysed</div>
+    <div class="t" data-a="zoom" style="--w:.3s"><div class="big">20K</div>units returned in 20 days</div>
+  </div>
+</div>
 <!--
 ╔══════════════════════════════════════════════════════════════╗
 ║  🧠  [SKILLS] Moving skill sphere and four skill cards
 ║  ✏️  Card skills are below. Sphere names are in NODES in the script
 ╚══════════════════════════════════════════════════════════════╝
 -->
-<section class="pg" id="skills"><h2 data-a="left">Skills</h2>
+<section id="skills"><h2 data-a="left">Skills</h2>
   <p class="lead" data-a="left">I don’t just report data. I turn it into decisions. Click a node or a card.</p>
   <div class="stage" data-a="zoom"><canvas id="eng" role="img" aria-label="Rotating sphere of skills; the same skills are listed in the cards below"></canvas></div>
   <p id="say" aria-live="polite"></p>
@@ -262,33 +227,23 @@ nav{inset:auto auto 10px 50%;translate:-50% 0;max-width:calc(100% - 12px);border
 ║  ✏️  data-c is py or ops and picks the filter
 ╚══════════════════════════════════════════════════════════════╝
 -->
-<section class="pg" id="projects"><h2 data-a="left">Projects</h2>
+<section id="projects"><h2 data-a="left">Projects</h2>
   <div class="chips" id="filter" data-a="left"><button class="on" data-f="">All</button><button data-f="py">Python</button><button data-f="ops">Supply chain</button></div>
   <div class="pgrid">
 <!-- 📌 PROJECT: SheetGrid Studio -->
 <article id="p1" class="t proj" data-c="py" data-a="left" style="--w:0.0s"><button class="shot" aria-label="Enlarge SheetGrid Studio"><img src="images/sheetgrid.webp" data-t="SheetGrid Studio" alt="SheetGrid Studio"></button>
-  <!-- 🔗 LIVE LINK for SheetGrid Studio: paste it inside href="" -->
-  <a class="chain" href="" target="_blank" rel="noopener" aria-label="Open SheetGrid Studio" title="Open live link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg></a>
   <h3>SheetGrid Studio<small>Excel workbook splitter</small></h3><p>Desktop app that splits Excel workbooks by any column value.</p><ul><li>Preserves 4 layers: styles, merges, formats, formulas</li><li>4 lock checkpoints before every export</li><li>Delivers consistent, ready-to-share reports for every zone</li><li>Multithreaded design keeps the screen responsive</li></ul><div class="tags"><span>Python</span><span>Excel</span><span>Desktop app</span></div></article>
 <!-- 📌 PROJECT: WH Auto Share V3.5 -->
 <article id="p2" class="t proj" data-c="py" data-a="up" style="--w:0.12s"><button class="shot" aria-label="Enlarge WH Auto Share V3.5"><img src="images/whatsapp.webp" data-t="WH Auto Share V3.5" alt="WH Auto Share V3.5"></button>
-  <!-- 🔗 LIVE LINK for WH Auto Share V3.5: paste it inside href="" -->
-  <a class="chain" href="" target="_blank" rel="noopener" aria-label="Open WH Auto Share V3.5" title="Open live link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg></a>
   <h3>WH Auto Share V3.5<small>WhatsApp dispatcher</small></h3><p>Automates WhatsApp delivery of Excel images, files and text messages.</p><ul><li>3 target types: contacts, groups, broadcasts</li><li>4 send modes for text and media</li><li>No paid API, keeping costs low</li><li>Image previews and live tracking reduce errors</li></ul><div class="tags"><span>Python</span><span>WhatsApp</span><span>Excel</span></div></article>
 <!-- 📌 PROJECT: Python to App Builder -->
 <article id="p3" class="t proj" data-c="py" data-a="right" style="--w:0.24s"><button class="shot" aria-label="Enlarge Python to App Builder"><img src="images/app-builder.webp" data-t="Python to App Builder" alt="Python to App Builder"></button>
-  <!-- 🔗 LIVE LINK for Python to App Builder: paste it inside href="" -->
-  <a class="chain" href="" target="_blank" rel="noopener" aria-label="Open Python to App Builder" title="Open live link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg></a>
   <h3>Python to App Builder<small>Script to EXE</small></h3><p>Turns Python scripts into Windows apps without typing any commands.</p><ul><li>4 guided steps from script to EXE</li><li>1 single-file executable option for sharing</li><li>Drag-and-drop input with custom icon selection</li><li>Live logs make build errors traceable</li></ul><div class="tags"><span>Python</span><span>Windows</span><span>EXE</span></div></article>
 <!-- 📌 PROJECT: One-click reporting -->
 <article id="p4" class="t proj" data-c="py" data-a="left" style="--w:0.0s"><button class="shot" aria-label="Enlarge One-click reporting"><img src="images/one-click.svg" data-t="One-click reporting" alt="One-click reporting"></button>
-  <!-- 🔗 LIVE LINK for One-click reporting: paste it inside href="" -->
-  <a class="chain" href="" target="_blank" rel="noopener" aria-label="Open One-click reporting" title="Open live link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg></a>
   <h3>One-click reporting<small>Python and Excel</small></h3><p>One click turns raw files into updated masters and dashboards.</p><ul><li>Processes 2–3 raw files per run</li><li>Zero VBA macros needed for refresh</li><li>Removes repetitive copy-paste from recurring reports</li><li>Keeps master files consistent and current</li></ul><div class="tags"><span>Python</span><span>Excel</span><span>Reporting</span></div></article>
 <!-- 📌 PROJECT: Summer GRT optimisation -->
 <article id="p5" class="t proj" data-c="ops" data-a="up" style="--w:0.12s"><button class="shot" aria-label="Enlarge Summer GRT optimisation"><img src="images/summer-grt.svg" data-t="Summer GRT optimisation" alt="Summer GRT optimisation"></button>
-  <!-- 🔗 LIVE LINK for Summer GRT optimisation: paste it inside href="" -->
-  <a class="chain" href="" target="_blank" rel="noopener" aria-label="Open Summer GRT optimisation" title="Open live link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg></a>
   <h3>Summer GRT optimisation<small>V-Bazaar, Sep to Oct 2025</small></h3><p>Led end-to-end stock transfers between retail stores and the warehouse.</p><ul><li>20,000 aged units returned in 20 days</li><li>2 teams aligned: retail and warehouse</li><li>Streamlined routes to cut freight costs</li><li>Standardised sorting to protect inventory accuracy</li></ul><div class="tags"><span>Supply chain</span><span>Reverse logistics</span><span>Inventory</span></div></article>
   </div>
   <dialog id="zoom"><img alt="Enlarged project image"></dialog>
@@ -299,27 +254,22 @@ nav{inset:auto auto 10px 50%;translate:-50% 0;max-width:calc(100% - 12px);border
 ║  ✏️  One course = one <div>. One job = one <details>
 ╚══════════════════════════════════════════════════════════════╝
 -->
-<div class="cols pg" id="work">
+<div class="cols" id="work">
+  <section><h2 data-a="left">Education</h2><div class="line">
+    <div class="t" data-a="left" style="--w:0.00s"><h3>MBA, Business Analytics &amp; Marketing</h3><small>Shri Ramswaroop Memorial University, 2023 to 2025. CGPA 7.5</small></div>
+    <div class="t" data-a="left" style="--w:0.12s"><h3>BBA, HR &amp; Finance</h3><small>Dr. Shakuntala Misra National University, 2019 to 2022. CGPA 6.5</small></div>
+    <div class="t" data-a="left" style="--w:0.24s"><h3>Intermediate, PCM</h3><small>Lucknow Model Public Inter College</small></div>
+  </div></section>
   <section><h2 data-a="right">Experience</h2><div class="line">
     <details class="t" data-a="right" style="--w:0.00s" open><summary><h3>Executive, Regenvo Mobile (Vivo-UP)<small>Feb 2026 to present, Lucknow</small></h3></summary><ul>
       <li>End-to-end MIS reporting across 23 zones: daily, weekly, monthly and ad-hoc</li>
       <li>Sales, inventory and stock movement across 100+ distributors</li>
       <li>8–10 KPI dashboards for zonal targets and efficiency</li>
       <li>Python reporting tools and a reusable app for the wider team</li></ul></details>
-    <details class="t" data-a="right" style="--w:0.12s" open><summary><h3>Management Trainee, V-Bazaar Retail<small>Jun 2025 to Feb 2026, Gurugram</small></h3></summary><ul>
+    <details class="t" data-a="right" style="--w:0.12s"><summary><h3>Management Trainee, V-Bazaar Retail<small>Jun 2025 to Feb 2026, Gurugram</small></h3></summary><ul>
       <li>Warehouse MIS and stock pipeline accuracy</li>
       <li>Store allocation using historical regional sales</li>
       <li>Sole lead: 20,000 units of aged stock returned in 20 days, with combined delivery and pickup routes</li></ul></details>
-  </div></section>
-  <section><h2 data-a="left">Education</h2><div class="line">
-    <div class="t" data-a="left" style="--w:0.00s"><h3>MBA, Business Analytics &amp; Marketing</h3><small>Shri Ramswaroop Memorial University, 2023 to 2025. CGPA 7.5</small></div>
-    <div class="t" data-a="left" style="--w:0.12s"><h3>BBA, HR &amp; Finance</h3><small>Dr. Shakuntala Misra National University, 2019 to 2022. CGPA 6.5</small></div>
-    <div class="t" data-a="left" style="--w:0.24s"><h3>Intermediate, PCM</h3><small>Lucknow Model Public Inter College</small></div>
-  </div><h2>Certification</h2><div class="certs">
-    <!-- 🏅 CERTIFICATE 1 -->
-    <article class="t cert" data-a="up"><span class="em" aria-hidden="true"><i>🏅</i></span><h3>IBM Certified Business Analyst</h3><small>IBM · April 2025</small>
-  <!-- 🔗 LIVE LINK for IBM Certified Business Analyst: paste it inside href="" -->
-  <a class="chain" href="" target="_blank" rel="noopener" aria-label="Open IBM Certified Business Analyst" title="Open live link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg></a></article>
   </div></section>
 </div>
 <!--
@@ -332,14 +282,19 @@ nav{inset:auto auto 10px 50%;translate:-50% 0;max-width:calc(100% - 12px);border
 ║  <a class="btn k" href="certificates/file.pdf" target="_blank" rel="noopener">View certificate</a>
 ╚══════════════════════════════════════════════════════════════╝
 -->
-
+<section id="certs"><h2 data-a="left">Certifications</h2>
+  <div class="certs">
+    <!-- 🏅 CERTIFICATE 1 -->
+    <article class="t cert" data-a="up"><span class="em" aria-hidden="true"><i>🏅</i></span><h3>IBM Certified Business Analyst</h3><small>IBM · April 2025</small></article>
+  </div>
+</section>
 <!--
 ╔══════════════════════════════════════════════════════════════╗
 ║  🎮  [BEYOND WORK] Esports and writing
 ║  ✏️  Add team, rank or sample lines inside <p>
 ╚══════════════════════════════════════════════════════════════╝
 -->
-<section class="pg" id="beyond"><h2 data-a="left">Beyond work</h2>
+<section id="beyond"><h2 data-a="left">Beyond work</h2>
   <div class="two">
     <div class="t" data-a="left"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 8h10a5 5 0 0 1 4.5 7c-1 3-3 3-5.500 0H8c-2.500 3-4.500 3-5.500 0A5 5 0 0 1 7 8zM7 10.500v3M5.500 12h3M16 11h.01M18 13h.01"/></svg></span><h3>Ex-esports player · Team IGL</h3><p>BGMI, CS:GO and CODM. I led my team as its IGL (in-game leader): calling the strategy, keeping everyone coordinated and making quick decisions under pressure, then reviewing our mistakes to play the next match better.</p><div class="tags" style="margin-top:14px"><span>Team leadership</span><span>In-game leader</span><span>Strategy calls</span><span>Quick decisions</span></div></div>
     <div class="t" data-a="right"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l4-1L20 7l-3-3L5 16zM14 7l3 3"/></svg></span><h3>AI content writer</h3><p>I mostly write poems and short lines with AI tools, editing until the words feel right and match the scenery I imagine.</p><div class="tags" style="margin-top:14px"><span>Poems</span><span>Short lines</span><span>Imagery</span></div></div>
@@ -351,7 +306,7 @@ nav{inset:auto auto 10px 50%;translate:-50% 0;max-width:calc(100% - 12px);border
 ║  ✏️  Email is in the script: const mail=
 ╚══════════════════════════════════════════════════════════════╝
 -->
-<section class="pg" id="contact"><h2 data-a="left">Contact</h2>
+<section id="contact"><h2 data-a="left">Contact</h2>
   <div class="two contact">
     <div class="links">
       <a class="t" data-a="left" style="--w:0.0s" href="https://www.linkedin.com/in/avinash-sharma-289844293/" target="_blank" rel="noopener"><span class="em" aria-hidden="true"><i>💼</i></span><b>LinkedIn</b><small>Connect with me</small></a>
@@ -366,10 +321,6 @@ nav{inset:auto auto 10px 50%;translate:-50% 0;max-width:calc(100% - 12px);border
       <div class="acts"><button class="btn">📨 Send with Gmail</button><button class="btn k" type="button" id="copy">📋 Copy Gmail address</button></div>
     </form>
   </div>
-<footer data-a="up">
-  <p class="motto">If it can be done ethically, I’ll find a way. I love finding answers, making work smoother and error-free, and removing manual effort wherever I can.</p>
-  <p style="margin-top:12px;color:var(--mute)">This portfolio was built with creativity and AI alone, without writing code or learning UI/UX.</p>
-</footer>
 </section>
 <!--
 ╔══════════════════════════════════════════════════════════════╗
@@ -377,10 +328,12 @@ nav{inset:auto auto 10px 50%;translate:-50% 0;max-width:calc(100% - 12px);border
 ║  ✏️  Your motivation line, then the AI note
 ╚══════════════════════════════════════════════════════════════╝
 -->
-
+<footer data-a="up">
+  <p class="motto">If it can be done ethically, I’ll find a way. I love finding answers, making work smoother and error-free, and removing manual effort wherever I can.</p>
+  <p style="margin-top:12px;color:var(--mute)">This portfolio was built with creativity and AI alone, without writing code or learning UI/UX.</p>
+</footer>
 </main>
-<nav aria-label="Sections"><a href="#home">Home</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#work">Experience</a><a href="#beyond">Beyond</a><a href="#contact">Contact</a></nav>
-<button id="theme" type="button"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.500-1.500M17.5 6.5L19 5"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button>
+<nav aria-label="Sections"><a href="#home">Home</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#work">Education</a><a href="#contact">Contact</a></nav>
 <!--
 ╔══════════════════════════════════════════════════════════════╗
 ║  🎛️  [SCRIPT] Makes the buttons and animations work
@@ -394,7 +347,7 @@ const root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:red
 const mail='avinashsharma.official3@gmail.com',phone='+91 89320 81535';
 
 // 🌗 theme
-const setTheme=t=>{root.dataset.theme=t;$('#theme').setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode')};
+const setTheme=t=>{root.dataset.theme=t;$('#theme').textContent=t==='dark'?'Light mode':'Dark mode'};
 let saved;try{saved=localStorage.getItem('look')}catch(e){}
 setTheme(saved||'light');
 $('#theme').onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';setTheme(t);try{localStorage.setItem('look',t)}catch(e){}};
@@ -406,14 +359,13 @@ function guard(img){const fix=()=>{if(!img.src.startsWith('data:'))img.src=art(i
 $$('.shot img').forEach(guard);
 
 // 📋 works list + preview, changes every 2.8 seconds
-
-
 const list=$$('#list a'),peek=$('#peek');let at=0,hold=false;
 peek.dataset.t='SheetGrid Studio';guard(peek);
 function pick(i){at=i;list.forEach((a,j)=>a.classList.toggle('on',i===j));peek.dataset.t=list[i].querySelector('b').textContent;peek.src=list[i].dataset.img;
   peek.classList.remove('swap');void peek.offsetWidth;peek.classList.add('swap')}
 list.forEach((a,i)=>{a.onpointerenter=a.onfocus=()=>{hold=true;pick(i)};a.onpointerleave=a.onblur=()=>hold=false;a.onclick=()=>$('#filter [data-f=""]').click()});
-pick(0);if(!calm)setInterval(()=>{if(!hold)pick((at+1)%list.length)},5000);
+pick(0);if(!calm)setInterval(()=>{if(!hold)pick((at+1)%list.length)},2800);
+
 // ✨ scroll animations + number count up
 function count(el){const m=el.textContent.match(/^(\d+)(.*)$/);if(!m)return;const t0=performance.now();
   (function step(t){const p=Math.min(1,Math.max(0,(t-t0)/1200));el.textContent=Math.round(m[1]*p)+m[2];if(p<1)requestAnimationFrame(step)})(t0)}
@@ -425,7 +377,7 @@ if('IntersectionObserver'in window&&!calm){
 
 // 📏 progress line and active menu
 function scrolled(){const max=root.scrollHeight-innerHeight;$('#bar').style.transform=`scaleX(${max?scrollY/max:0})`;
-  let cur='home';['skills','projects','work','beyond','contact'].forEach(id=>{if($('#'+id).getBoundingClientRect().top<innerHeight*.45)cur=id});
+  let cur='home';['skills','projects','work','contact'].forEach(id=>{if($('#'+id).getBoundingClientRect().top<innerHeight*.45)cur=id});
   if(scrollY>=max-4)cur='contact';$$('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+cur))}
 addEventListener('scroll',scrolled,{passive:true});scrolled();
 
